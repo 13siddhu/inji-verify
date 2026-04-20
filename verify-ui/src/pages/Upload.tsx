@@ -34,6 +34,8 @@ export const Upload = () => {
     vc: unknown;
     vcStatus: string
   }[]) => {
+      console.log("QR Code Processed:", data);  // Add this
+      console.log("VC Status:", data[0].vcStatus);  // Add this
     dispatch(verificationComplete({verificationResult: data[0]}));
   }
 
@@ -52,6 +54,7 @@ export const Upload = () => {
             uploadButtonId={"upload-qr"}
             uploadButtonStyle="hidden"
             onError={(error) => {
+                console.log("QR Upload Error:", error);  // Add this
               dispatch(
                 raiseAlert({
                   message: error.message,

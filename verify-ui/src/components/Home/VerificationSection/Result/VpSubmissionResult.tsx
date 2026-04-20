@@ -86,12 +86,31 @@ const VpSubmissionResult: React.FC<VpSubmissionResultProps> = ({
 
   useEffect(() => {
     clearTimer();
-    timerRef.current = setTimeout(() => {
-      dispatch(resetVpRequest());
-    }, DisplayTimeout);
+    
+    if (allVerified) {
+      timerRef.current = setTimeout(() => {
+        navigate(Pages.VerifiedLanding, {
+          state: { vcStatus: "SUCCESS" },
+        });
+      }, 1500);
+    } else {
+      timerRef.current = setTimeout(() => {
+        dispatch(resetVpRequest());
+      }, DisplayTimeout);
+    }
 
     return () => clearTimer();
-  }, [dispatch]);
+  }, [dispatch, allVerified, navigate]);
+
+  // Log the credentials data to the console for collection/debugging
+  useEffect(() => {
+    if (verifiedVcs && verifiedVcs.length > 0) {
+      console.log("[Verification Result Console Data] Verified VCs:", verifiedVcs);
+    }
+    if (unverifiedClaims && unverifiedClaims.length > 0) {
+      console.log("[Verification Result Console Data] Unverified Claims:", unverifiedClaims);
+    }
+  }, [verifiedVcs, unverifiedClaims]);
 
   return (
     <div className="space-y-6 mb-[100px] lg:mb-0">

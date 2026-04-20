@@ -13,6 +13,7 @@ export const Pages = {
     VerifyCredentials: "/verify",
     LoanApplication: "/loan-application",
     Offline: "/offline",
+    VerifiedLanding: "/welcome",
     PageNotFound: "*"
 }
 

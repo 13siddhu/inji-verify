@@ -16,6 +16,7 @@ import { goToHomeScreen } from "./redux/features/verification/verification.slice
 import { Verify } from "./pages/Verify";
 import PageTemplate from "./components/PageTemplate";
 import LoanApplication from "./pages/LoanApplication";
+import { VerifiedLanding } from "./pages/VerifiedLanding";
 
 function switchToVerificationMethod(method: VerificationMethod) {
   store.dispatch(goToHomeScreen({ method }));
@@ -29,32 +30,36 @@ const router = createBrowserRouter([
     children: [
       {
         path: Pages.Home,
-        element: <Home/>,
+        element: <Home />,
         loader: () => switchToVerificationMethod("UPLOAD"),
       },
       {
         path: Pages.Scan,
-        element: <Scan/>,
+        element: <Scan />,
         loader: () => switchToVerificationMethod("SCAN"),
       },
       {
         path: Pages.VerifyCredentials,
-        element: <Verify/>,
+        element: <Verify />,
         loader: () => switchToVerificationMethod("VERIFY"),
       },
       {
         path: Pages.LoanApplication,
-        element: <LoanApplication/>,
+        element: <LoanApplication />,
       },
       {
         path: Pages.Offline,
-        element: <Offline/>,
+        element: <Offline />,
       },
       {
         path: Pages.PageNotFound,
-        element: <PageNotFound404/>,
+        element: <PageNotFound404 />,
       },
     ]
+  },
+  {
+    path: Pages.VerifiedLanding,
+    element: <VerifiedLanding />,
   }
 ]);
 
@@ -70,9 +75,9 @@ function App() {
 
   return (
     <div className="font-base">
-      <RouterProvider router={router}/>
-      <AlertMessage isRtl={rtl}/>
-      <PreloadImages imageUrls={preloadImages}/>
+      <RouterProvider router={router} />
+      <AlertMessage isRtl={rtl} />
+      <PreloadImages imageUrls={preloadImages} />
     </div>
   );
 }

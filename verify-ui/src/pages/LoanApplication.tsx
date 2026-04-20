@@ -117,11 +117,30 @@ export function LoanApplication() {
   const state = (location.state || {}) as LoanLocationState;
   const [consentGiven, setConsentGiven] = useState(false);
 
-  const { credentialData, vcStatus, verifiedVcs } = state;
+  const { credentialData, verifiedVcs } = state;
 
+  console.warn("================ RAW CREDENTIAL DATA ================");
+  console.warn("Raw Verified VCs:", verifiedVcs);
+  console.warn("Raw Credential Data:", credentialData);
+  console.warn("=====================================================");
+
+  // --- Dynamic VP Generation Logic ---
+  const rawVc = verifiedVcs && verifiedVcs.length > 0 ? verifiedVcs[0].vc : credentialData;
+  const holderId = (rawVc as any)?.credentialSubject?.id || (rawVc as any)?.sub || "did:unknown";
+  
+  const generatedVp = {
+    "@context": ["https://www.w3.org/2018/credentials/v1"],
+    "type": ["VerifiablePresentation"],
+    "holder": holderId,
+    "verifiableCredential": [rawVc]
+  };
+
+  console.warn("================ GENERATED VP ENVELOPE ================");
+  console.warn(JSON.stringify(generatedVp, null, 2));
+  console.warn("=======================================================");
+  console.error("No error");
   // Build credential sections
   const credentialSections: { title: string; fields: { key: string; value: any }[]; index: number }[] = [];
-
   if (verifiedVcs && verifiedVcs.length > 0) {
     verifiedVcs.forEach((item, idx) => {
       const fields = extractFieldsFromVc(item.vc as AnyVc);
@@ -224,11 +243,10 @@ export function LoanApplication() {
         {credentialSections.length > 0 && (
           <button
             disabled={!consentGiven}
-            className={`w-full py-3 rounded-2xl text-sm font-semibold transition-all duration-200 shadow-md mb-6 ${
-              consentGiven
-                ? "bg-blue-600 text-white hover:bg-blue-700 active:scale-95"
-                : "bg-gray-200 text-gray-400 cursor-not-allowed"
-            }`}
+            className={`w-full py-3 rounded-2xl text-sm font-semibold transition-all duration-200 shadow-md mb-6 ${consentGiven
+              ? "bg-blue-600 text-white hover:bg-blue-700 active:scale-95"
+              : "bg-gray-200 text-gray-400 cursor-not-allowed"
+              }`}
           >
             {consentGiven ? "✅ Proceed with Loan Application" : "Consent Required to Proceed"}
           </button>

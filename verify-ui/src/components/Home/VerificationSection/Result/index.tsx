@@ -88,12 +88,21 @@ const Result = () => {
 
   useEffect(() => {
     clearTimer();
-    timerRef.current = setTimeout(() => {
-       dispatch(goToHomeScreen({}));
-    }, DisplayTimeout);
+    
+    if (vcStatus === "SUCCESS" && claims) {
+      timerRef.current = setTimeout(() => {
+        navigate(Pages.VerifiedLanding, {
+          state: { credentialData: claims, vcStatus },
+        });
+      }, 1500);
+    } else {
+      timerRef.current = setTimeout(() => {
+         dispatch(goToHomeScreen({}));
+      }, DisplayTimeout);
+    }
 
     return () => clearTimer();
-  }, [dispatch]);
+  }, [dispatch, vcStatus, claims, navigate]);
 
   return (
     <div id="result-section" className="relative mb-[100px]">

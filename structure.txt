@@ -804,11 +804,494 @@
 │   │                           ├── SecurityUtilsTest.java
 │   │                           └── UtilsTest.java
 │   └── target
+│       ├── apidocs
+│       │   ├── allclasses-index.html
+│       │   ├── allpackages-index.html
+│       │   ├── constant-values.html
+│       │   ├── copy.svg
+│       │   ├── element-list
+│       │   ├── help-doc.html
+│       │   ├── index-all.html
+│       │   ├── index.html
+│       │   ├── io
+│       │   │   └── inji
+│       │   │       └── verify
+│       │   │           ├── class-use
+│       │   │           │   └── VerifyServiceApplication.html
+│       │   │           ├── config
+│       │   │           │   ├── AppConfig.html
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── AppConfig.html
+│       │   │           │   │   ├── CustomErrorAttributes.html
+│       │   │           │   │   ├── ExceptionHandlerConfig.html
+│       │   │           │   │   └── OpenAPIConfig.html
+│       │   │           │   ├── CustomErrorAttributes.html
+│       │   │           │   ├── ExceptionHandlerConfig.html
+│       │   │           │   ├── OpenAPIConfig.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   └── package-use.html
+│       │   │           ├── controller
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── DidWebController.html
+│       │   │           │   │   ├── VCSubmissionController.html
+│       │   │           │   │   ├── VCVerificationController.html
+│       │   │           │   │   ├── VPDefinitionController.html
+│       │   │           │   │   ├── VPRequestController.html
+│       │   │           │   │   ├── VPResultController.html
+│       │   │           │   │   └── VPSubmissionController.html
+│       │   │           │   ├── DidWebController.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── VCSubmissionController.html
+│       │   │           │   ├── VCVerificationController.html
+│       │   │           │   ├── VPDefinitionController.html
+│       │   │           │   ├── VPRequestController.html
+│       │   │           │   ├── VPResultController.html
+│       │   │           │   └── VPSubmissionController.html
+│       │   │           ├── dto
+│       │   │           │   ├── authorizationrequest
+│       │   │           │   │   ├── AuthorizationRequestResponseDto.html
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── AuthorizationRequestResponseDto.html
+│       │   │           │   │   │   ├── VPRequestCreateDto.html
+│       │   │           │   │   │   ├── VPRequestResponseDto.html
+│       │   │           │   │   │   ├── VPRequestStatusDto.html
+│       │   │           │   │   │   └── VPResultDto.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   ├── VPRequestCreateDto.html
+│       │   │           │   │   ├── VPRequestResponseDto.html
+│       │   │           │   │   ├── VPRequestStatusDto.html
+│       │   │           │   │   └── VPResultDto.html
+│       │   │           │   ├── client
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── ClientMetadataDto.html
+│       │   │           │   │   │   ├── LdpVp.html
+│       │   │           │   │   │   ├── SdJwt.html
+│       │   │           │   │   │   └── VpFormats.html
+│       │   │           │   │   ├── ClientMetadataDto.html
+│       │   │           │   │   ├── LdpVp.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   ├── SdJwt.html
+│       │   │           │   │   └── VpFormats.html
+│       │   │           │   ├── core
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── CredentialStatusErrorDto.html
+│       │   │           │   │   │   └── ErrorDto.html
+│       │   │           │   │   ├── CredentialStatusErrorDto.html
+│       │   │           │   │   ├── ErrorDto.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   └── package-use.html
+│       │   │           │   ├── presentation
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── ConstraintsDTO.html
+│       │   │           │   │   │   ├── FieldDTO.html
+│       │   │           │   │   │   ├── FilterDTO.html
+│       │   │           │   │   │   ├── FormatDto.html
+│       │   │           │   │   │   ├── InputDescriptorDto.html
+│       │   │           │   │   │   ├── JwtDto.html
+│       │   │           │   │   │   ├── JwtVcDto.html
+│       │   │           │   │   │   ├── LdpVcDto.html
+│       │   │           │   │   │   ├── SubmissionRequirementDto.html
+│       │   │           │   │   │   └── VPDefinitionResponseDto.html
+│       │   │           │   │   ├── ConstraintsDTO.html
+│       │   │           │   │   ├── FieldDTO.html
+│       │   │           │   │   ├── FilterDTO.html
+│       │   │           │   │   ├── FormatDto.html
+│       │   │           │   │   ├── InputDescriptorDto.html
+│       │   │           │   │   ├── JwtDto.html
+│       │   │           │   │   ├── JwtVcDto.html
+│       │   │           │   │   ├── LdpVcDto.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   ├── SubmissionRequirementDto.html
+│       │   │           │   │   └── VPDefinitionResponseDto.html
+│       │   │           │   ├── result
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── CredentialResultsDto.html
+│       │   │           │   │   │   ├── HolderProofCheckDto.html
+│       │   │           │   │   │   ├── VCResultDto.html
+│       │   │           │   │   │   ├── VerificationRequestDto.html
+│       │   │           │   │   │   ├── VerificationSummary.html
+│       │   │           │   │   │   ├── VPTokenDto.html
+│       │   │           │   │   │   └── VPVerificationResultDto.html
+│       │   │           │   │   ├── CredentialResultsDto.html
+│       │   │           │   │   ├── HolderProofCheckDto.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   ├── VCResultDto.html
+│       │   │           │   │   ├── VerificationRequestDto.html
+│       │   │           │   │   ├── VerificationSummary.html
+│       │   │           │   │   ├── VPTokenDto.html
+│       │   │           │   │   └── VPVerificationResultDto.html
+│       │   │           │   ├── submission
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── DescriptorMapDto.html
+│       │   │           │   │   │   ├── PathNestedDto.html
+│       │   │           │   │   │   ├── PresentationSubmissionDto.html
+│       │   │           │   │   │   ├── VCSubmissionDto.html
+│       │   │           │   │   │   ├── VCSubmissionResponseDto.html
+│       │   │           │   │   │   ├── VCSubmissionVerificationStatusDto.html
+│       │   │           │   │   │   ├── VPSubmissionDto.html
+│       │   │           │   │   │   └── VPTokenResultDto.html
+│       │   │           │   │   ├── DescriptorMapDto.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   ├── PathNestedDto.html
+│       │   │           │   │   ├── PresentationSubmissionDto.html
+│       │   │           │   │   ├── VCSubmissionDto.html
+│       │   │           │   │   ├── VCSubmissionResponseDto.html
+│       │   │           │   │   ├── VCSubmissionVerificationStatusDto.html
+│       │   │           │   │   ├── VPSubmissionDto.html
+│       │   │           │   │   └── VPTokenResultDto.html
+│       │   │           │   └── verification
+│       │   │           │       ├── class-use
+│       │   │           │       │   ├── ExpiryCheckDto.html
+│       │   │           │       │   ├── SchemaAndSignatureCheckDto.html
+│       │   │           │       │   ├── StatusCheckDto.html
+│       │   │           │       │   ├── VCVerificationRequestDto.html
+│       │   │           │       │   ├── VCVerificationResultDto.html
+│       │   │           │       │   └── VCVerificationStatusDto.html
+│       │   │           │       ├── ExpiryCheckDto.html
+│       │   │           │       ├── package-summary.html
+│       │   │           │       ├── package-tree.html
+│       │   │           │       ├── package-use.html
+│       │   │           │       ├── SchemaAndSignatureCheckDto.html
+│       │   │           │       ├── StatusCheckDto.html
+│       │   │           │       ├── VCVerificationRequestDto.html
+│       │   │           │       ├── VCVerificationResultDto.html
+│       │   │           │       └── VCVerificationStatusDto.html
+│       │   │           ├── enums
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── ErrorCode.html
+│       │   │           │   │   ├── KBJwtErrorCodes.html
+│       │   │           │   │   ├── VPRequestStatus.html
+│       │   │           │   │   └── VPResultStatus.html
+│       │   │           │   ├── ErrorCode.html
+│       │   │           │   ├── KBJwtErrorCodes.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── VPRequestStatus.html
+│       │   │           │   └── VPResultStatus.html
+│       │   │           ├── exception
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── CredentialStatusCheckException.html
+│       │   │           │   │   ├── DidGenerationException.html
+│       │   │           │   │   ├── InvalidCredentialException.html
+│       │   │           │   │   ├── InvalidVpTokenException.html
+│       │   │           │   │   ├── JWTCreationException.html
+│       │   │           │   │   ├── PresentationDefinitionNotFoundException.html
+│       │   │           │   │   ├── SerializationException.html
+│       │   │           │   │   ├── TokenMatchingFailedException.html
+│       │   │           │   │   ├── VPRequestNotFoundException.html
+│       │   │           │   │   ├── VPSubmissionNotFoundException.html
+│       │   │           │   │   ├── VPSubmissionWalletError.html
+│       │   │           │   │   └── VPWithoutProofException.html
+│       │   │           │   ├── CredentialStatusCheckException.html
+│       │   │           │   ├── DidGenerationException.html
+│       │   │           │   ├── InvalidCredentialException.html
+│       │   │           │   ├── InvalidVpTokenException.html
+│       │   │           │   ├── JWTCreationException.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── PresentationDefinitionNotFoundException.html
+│       │   │           │   ├── SerializationException.html
+│       │   │           │   ├── TokenMatchingFailedException.html
+│       │   │           │   ├── VPRequestNotFoundException.html
+│       │   │           │   ├── VPSubmissionNotFoundException.html
+│       │   │           │   ├── VPSubmissionWalletError.html
+│       │   │           │   └── VPWithoutProofException.html
+│       │   │           ├── key
+│       │   │           │   ├── class-use
+│       │   │           │   │   └── Extractor.html
+│       │   │           │   ├── Extractor.html
+│       │   │           │   ├── impl
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   └── P12KeyExtractor.html
+│       │   │           │   │   ├── P12KeyExtractor.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   └── package-use.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   └── package-use.html
+│       │   │           ├── models
+│       │   │           │   ├── AuthorizationRequestCreateResponse.html
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── AuthorizationRequestCreateResponse.html
+│       │   │           │   │   ├── PresentationDefinition.html
+│       │   │           │   │   ├── VCSubmission.html
+│       │   │           │   │   └── VPSubmission.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── PresentationDefinition.html
+│       │   │           │   ├── VCSubmission.html
+│       │   │           │   └── VPSubmission.html
+│       │   │           ├── package-summary.html
+│       │   │           ├── package-tree.html
+│       │   │           ├── package-use.html
+│       │   │           ├── repository
+│       │   │           │   ├── AuthorizationRequestCreateResponseRepository.html
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── AuthorizationRequestCreateResponseRepository.html
+│       │   │           │   │   ├── PresentationDefinitionRepository.html
+│       │   │           │   │   ├── VCSubmissionRepository.html
+│       │   │           │   │   └── VPSubmissionRepository.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── PresentationDefinitionRepository.html
+│       │   │           │   ├── VCSubmissionRepository.html
+│       │   │           │   └── VPSubmissionRepository.html
+│       │   │           ├── serialization
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── GenericConverter.html
+│       │   │           │   │   └── ListConverter.html
+│       │   │           │   ├── GenericConverter.html
+│       │   │           │   ├── impl
+│       │   │           │   │   ├── AuthorizationRequestResponseDtoConverter.html
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── AuthorizationRequestResponseDtoConverter.html
+│       │   │           │   │   │   ├── FormatDtoConverter.html
+│       │   │           │   │   │   ├── ListInputDescriptorDtoConverter.html
+│       │   │           │   │   │   ├── ListSubmissionRequirementDtoConverter.html
+│       │   │           │   │   │   └── PresentationSubmissionDtoConverter.html
+│       │   │           │   │   ├── FormatDtoConverter.html
+│       │   │           │   │   ├── ListInputDescriptorDtoConverter.html
+│       │   │           │   │   ├── ListSubmissionRequirementDtoConverter.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   └── PresentationSubmissionDtoConverter.html
+│       │   │           │   ├── ListConverter.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   └── package-use.html
+│       │   │           ├── services
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── KeyManagementService.html
+│       │   │           │   │   ├── VCSubmissionService.html
+│       │   │           │   │   ├── VCVerificationService.html
+│       │   │           │   │   ├── VerifiablePresentationRequestService.html
+│       │   │           │   │   ├── VerifiablePresentationSubmissionService.html
+│       │   │           │   │   └── VPDefinitionService.html
+│       │   │           │   ├── impl
+│       │   │           │   │   ├── class-use
+│       │   │           │   │   │   ├── P12FileKeyManagementServiceImpl.html
+│       │   │           │   │   │   ├── VCSubmissionServiceImpl.html
+│       │   │           │   │   │   ├── VCVerificationServiceImpl.html
+│       │   │           │   │   │   ├── VerifiablePresentationRequestServiceImpl.html
+│       │   │           │   │   │   ├── VerifiablePresentationSubmissionServiceImpl.html
+│       │   │           │   │   │   └── VPDefinitionServiceImpl.html
+│       │   │           │   │   ├── P12FileKeyManagementServiceImpl.html
+│       │   │           │   │   ├── package-summary.html
+│       │   │           │   │   ├── package-tree.html
+│       │   │           │   │   ├── package-use.html
+│       │   │           │   │   ├── VCSubmissionServiceImpl.html
+│       │   │           │   │   ├── VCVerificationServiceImpl.html
+│       │   │           │   │   ├── VerifiablePresentationRequestServiceImpl.html
+│       │   │           │   │   ├── VerifiablePresentationSubmissionServiceImpl.html
+│       │   │           │   │   └── VPDefinitionServiceImpl.html
+│       │   │           │   ├── KeyManagementService.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── VCSubmissionService.html
+│       │   │           │   ├── VCVerificationService.html
+│       │   │           │   ├── VerifiablePresentationRequestService.html
+│       │   │           │   ├── VerifiablePresentationSubmissionService.html
+│       │   │           │   └── VPDefinitionService.html
+│       │   │           ├── shared
+│       │   │           │   ├── class-use
+│       │   │           │   │   └── Constants.html
+│       │   │           │   ├── Constants.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   └── package-use.html
+│       │   │           ├── utils
+│       │   │           │   ├── class-use
+│       │   │           │   │   ├── DIDDocumentUtil.html
+│       │   │           │   │   ├── SecurityUtils.html
+│       │   │           │   │   └── Utils.html
+│       │   │           │   ├── DIDDocumentUtil.html
+│       │   │           │   ├── package-summary.html
+│       │   │           │   ├── package-tree.html
+│       │   │           │   ├── package-use.html
+│       │   │           │   ├── SecurityUtils.html
+│       │   │           │   └── Utils.html
+│       │   │           └── VerifyServiceApplication.html
+│       │   ├── legal
+│       │   │   ├── ADDITIONAL_LICENSE_INFO
+│       │   │   ├── ASSEMBLY_EXCEPTION
+│       │   │   ├── jquery.md
+│       │   │   ├── jqueryUI.md
+│       │   │   └── LICENSE
+│       │   ├── link.svg
+│       │   ├── member-search-index.js
+│       │   ├── module-search-index.js
+│       │   ├── overview-summary.html
+│       │   ├── overview-tree.html
+│       │   ├── package-search-index.js
+│       │   ├── resources
+│       │   │   ├── glass.png
+│       │   │   └── x.png
+│       │   ├── script-dir
+│       │   │   ├── jquery-3.6.1.min.js
+│       │   │   ├── jquery-ui.min.css
+│       │   │   └── jquery-ui.min.js
+│       │   ├── script.js
+│       │   ├── search.html
+│       │   ├── search.js
+│       │   ├── search-page.js
+│       │   ├── serialized-form.html
+│       │   ├── stylesheet.css
+│       │   ├── tag-search-index.js
+│       │   └── type-search-index.js
 │       ├── classes
 │       │   ├── application-local.properties
 │       │   ├── application.properties
 │       │   ├── bootstrap.properties
 │       │   ├── git.properties
+│       │   ├── io
+│       │   │   └── inji
+│       │   │       └── verify
+│       │   │           ├── config
+│       │   │           │   ├── AppConfig.class
+│       │   │           │   ├── CustomErrorAttributes.class
+│       │   │           │   ├── ExceptionHandlerConfig.class
+│       │   │           │   └── OpenAPIConfig.class
+│       │   │           ├── controller
+│       │   │           │   ├── DidWebController.class
+│       │   │           │   ├── VCSubmissionController.class
+│       │   │           │   ├── VCVerificationController.class
+│       │   │           │   ├── VPDefinitionController.class
+│       │   │           │   ├── VPRequestController.class
+│       │   │           │   ├── VPResultController.class
+│       │   │           │   └── VPSubmissionController.class
+│       │   │           ├── dto
+│       │   │           │   ├── authorizationrequest
+│       │   │           │   │   ├── AuthorizationRequestResponseDto.class
+│       │   │           │   │   ├── VPRequestCreateDto.class
+│       │   │           │   │   ├── VPRequestResponseDto.class
+│       │   │           │   │   ├── VPRequestStatusDto.class
+│       │   │           │   │   └── VPResultDto.class
+│       │   │           │   ├── client
+│       │   │           │   │   ├── ClientMetadataDto.class
+│       │   │           │   │   ├── LdpVp.class
+│       │   │           │   │   ├── SdJwt.class
+│       │   │           │   │   └── VpFormats.class
+│       │   │           │   ├── core
+│       │   │           │   │   ├── CredentialStatusErrorDto.class
+│       │   │           │   │   └── ErrorDto.class
+│       │   │           │   ├── presentation
+│       │   │           │   │   ├── ConstraintsDTO.class
+│       │   │           │   │   ├── FieldDTO.class
+│       │   │           │   │   ├── FilterDTO.class
+│       │   │           │   │   ├── FormatDto.class
+│       │   │           │   │   ├── InputDescriptorDto.class
+│       │   │           │   │   ├── JwtDto.class
+│       │   │           │   │   ├── JwtVcDto.class
+│       │   │           │   │   ├── LdpVcDto.class
+│       │   │           │   │   ├── SubmissionRequirementDto.class
+│       │   │           │   │   └── VPDefinitionResponseDto.class
+│       │   │           │   ├── result
+│       │   │           │   │   ├── CredentialResultsDto.class
+│       │   │           │   │   ├── HolderProofCheckDto.class
+│       │   │           │   │   ├── VCResultDto.class
+│       │   │           │   │   ├── VerificationRequestDto.class
+│       │   │           │   │   ├── VerificationSummary.class
+│       │   │           │   │   ├── VPTokenDto.class
+│       │   │           │   │   └── VPVerificationResultDto.class
+│       │   │           │   ├── submission
+│       │   │           │   │   ├── DescriptorMapDto.class
+│       │   │           │   │   ├── PathNestedDto.class
+│       │   │           │   │   ├── PresentationSubmissionDto.class
+│       │   │           │   │   ├── VCSubmissionDto.class
+│       │   │           │   │   ├── VCSubmissionResponseDto.class
+│       │   │           │   │   ├── VCSubmissionVerificationStatusDto.class
+│       │   │           │   │   ├── VPSubmissionDto.class
+│       │   │           │   │   └── VPTokenResultDto.class
+│       │   │           │   └── verification
+│       │   │           │       ├── ExpiryCheckDto.class
+│       │   │           │       ├── SchemaAndSignatureCheckDto.class
+│       │   │           │       ├── StatusCheckDto.class
+│       │   │           │       ├── VCVerificationRequestDto.class
+│       │   │           │       ├── VCVerificationResultDto.class
+│       │   │           │       └── VCVerificationStatusDto.class
+│       │   │           ├── enums
+│       │   │           │   ├── ErrorCode.class
+│       │   │           │   ├── KBJwtErrorCodes.class
+│       │   │           │   ├── VPRequestStatus.class
+│       │   │           │   └── VPResultStatus.class
+│       │   │           ├── exception
+│       │   │           │   ├── CredentialStatusCheckException.class
+│       │   │           │   ├── DidGenerationException.class
+│       │   │           │   ├── InvalidCredentialException.class
+│       │   │           │   ├── InvalidVpTokenException.class
+│       │   │           │   ├── JWTCreationException.class
+│       │   │           │   ├── PresentationDefinitionNotFoundException.class
+│       │   │           │   ├── SerializationException.class
+│       │   │           │   ├── TokenMatchingFailedException.class
+│       │   │           │   ├── VPRequestNotFoundException.class
+│       │   │           │   ├── VPSubmissionNotFoundException.class
+│       │   │           │   ├── VPSubmissionWalletError.class
+│       │   │           │   └── VPWithoutProofException.class
+│       │   │           ├── key
+│       │   │           │   ├── Extractor.class
+│       │   │           │   └── impl
+│       │   │           │       └── P12KeyExtractor.class
+│       │   │           ├── models
+│       │   │           │   ├── AuthorizationRequestCreateResponse.class
+│       │   │           │   ├── PresentationDefinition.class
+│       │   │           │   ├── VCSubmission.class
+│       │   │           │   └── VPSubmission.class
+│       │   │           ├── repository
+│       │   │           │   ├── AuthorizationRequestCreateResponseRepository.class
+│       │   │           │   ├── PresentationDefinitionRepository.class
+│       │   │           │   ├── VCSubmissionRepository.class
+│       │   │           │   └── VPSubmissionRepository.class
+│       │   │           ├── serialization
+│       │   │           │   ├── GenericConverter.class
+│       │   │           │   ├── impl
+│       │   │           │   │   ├── AuthorizationRequestResponseDtoConverter.class
+│       │   │           │   │   ├── FormatDtoConverter.class
+│       │   │           │   │   ├── ListInputDescriptorDtoConverter.class
+│       │   │           │   │   ├── ListSubmissionRequirementDtoConverter.class
+│       │   │           │   │   └── PresentationSubmissionDtoConverter.class
+│       │   │           │   └── ListConverter.class
+│       │   │           ├── services
+│       │   │           │   ├── impl
+│       │   │           │   │   ├── P12FileKeyManagementServiceImpl.class
+│       │   │           │   │   ├── VCSubmissionServiceImpl.class
+│       │   │           │   │   ├── VCVerificationServiceImpl.class
+│       │   │           │   │   ├── VerifiablePresentationRequestServiceImpl.class
+│       │   │           │   │   ├── VerifiablePresentationSubmissionServiceImpl.class
+│       │   │           │   │   └── VPDefinitionServiceImpl.class
+│       │   │           │   ├── KeyManagementService.class
+│       │   │           │   ├── VCSubmissionService.class
+│       │   │           │   ├── VCVerificationService.class
+│       │   │           │   ├── VerifiablePresentationRequestService.class
+│       │   │           │   ├── VerifiablePresentationSubmissionService.class
+│       │   │           │   └── VPDefinitionService.class
+│       │   │           ├── shared
+│       │   │           │   └── Constants.class
+│       │   │           ├── utils
+│       │   │           │   ├── DIDDocumentUtil.class
+│       │   │           │   ├── SecurityUtils.class
+│       │   │           │   └── Utils.class
+│       │   │           └── VerifyServiceApplication.class
 │       │   ├── META-INF
 │       │   │   └── build-info.properties
 │       │   ├── sample-keystore
@@ -947,9 +1430,210 @@
 │       │   └── annotations
 │       ├── generated-test-sources
 │       │   └── test-annotations
-│       └── test-classes
+│       ├── javadoc-bundle-options
+│       │   └── javadoc-options-javadoc-resources.xml
+│       ├── maven-archiver
+│       │   └── pom.properties
+│       ├── maven-javadoc-plugin-stale-data.txt
+│       ├── maven-status
+│       │   └── maven-compiler-plugin
+│       │       ├── compile
+│       │       │   └── default-compile
+│       │       │       ├── createdFiles.lst
+│       │       │       └── inputFiles.lst
+│       │       └── testCompile
+│       │           └── default-testCompile
+│       │               ├── createdFiles.lst
+│       │               └── inputFiles.lst
+│       ├── test-classes
+│       │   └── io
+│       │       └── inji
+│       │           └── verify
+│       │               ├── config
+│       │               │   └── OpenAPIConfigTest.class
+│       │               ├── controller
+│       │               │   ├── DidWebControllerTest.class
+│       │               │   ├── ReflectedXssTest$DummyController.class
+│       │               │   ├── ReflectedXssTest.class
+│       │               │   ├── VCSubmissionControllerTest.class
+│       │               │   ├── VCVerificationControllerTest.class
+│       │               │   ├── VPDefinitionControllerTest.class
+│       │               │   ├── VPRequestControllerTest.class
+│       │               │   ├── VPResultControllerTest.class
+│       │               │   └── VPSubmissionControllerTest.class
+│       │               ├── dto
+│       │               │   ├── authorizationrequest
+│       │               │   │   ├── AuthorizationRequestResponseDtoTest.class
+│       │               │   │   ├── StatusDtoTest.class
+│       │               │   │   ├── VPRequestCreateDtoTest.class
+│       │               │   │   ├── VPRequestResponseDtoTest.class
+│       │               │   │   └── VPResultDtoTest.class
+│       │               │   ├── client
+│       │               │   │   └── VpFormatsTest.class
+│       │               │   ├── core
+│       │               │   │   └── ErrorDtoTest.class
+│       │               │   ├── presentation
+│       │               │   │   ├── ConstraintsDTOTest.class
+│       │               │   │   ├── FieldDTOTest.class
+│       │               │   │   ├── FilterDTOTest.class
+│       │               │   │   ├── InputDescriptorDtoTest.class
+│       │               │   │   ├── SubmissionRequirementDtoTest.class
+│       │               │   │   └── VPDefinitionResponseDtoTest.class
+│       │               │   ├── result
+│       │               │   │   └── VCResultDtoTest.class
+│       │               │   ├── submission
+│       │               │   │   ├── DescriptorMapDtoTest.class
+│       │               │   │   ├── PathNestedDtoTest.class
+│       │               │   │   ├── PresentationSubmissionDtoTest.class
+│       │               │   │   ├── VPSubmissionDtoTest.class
+│       │               │   │   └── VPTokenResultDtoTest.class
+│       │               │   └── verification
+│       │               │       └── VCVerificationStatusDtoTest.class
+│       │               ├── enums
+│       │               │   └── ErrorCodeTest.class
+│       │               ├── exception
+│       │               │   ├── DidGenerationExceptionTest.class
+│       │               │   ├── JWTCreationExceptionTest.class
+│       │               │   ├── PresentationDefinitionNotFoundExceptionTest.class
+│       │               │   ├── TokenMatchingFailedExceptionTest.class
+│       │               │   ├── VPRequestNotFoundExceptionTest.class
+│       │               │   ├── VPSubmissionNotFoundExceptionTest.class
+│       │               │   └── VPWithoutProofExceptionTest.class
+│       │               ├── key
+│       │               │   └── P12KeyExtractorTest.class
+│       │               ├── models
+│       │               │   ├── AuthorizationRequestCreateResponseTest.class
+│       │               │   ├── PresentationDefinitionTest.class
+│       │               │   ├── VCSubmissionTest.class
+│       │               │   └── VPSubmissionTest.class
+│       │               ├── serialization
+│       │               │   ├── GenericConverterTest$1.class
+│       │               │   ├── GenericConverterTest.class
+│       │               │   ├── ListConverterTest$1.class
+│       │               │   ├── ListConverterTest.class
+│       │               │   ├── TestObjectA.class
+│       │               │   └── TestObjectB.class
+│       │               ├── services
+│       │               │   └── impl
+│       │               │       ├── P12FileKeyManagementServiceImplTest.class
+│       │               │       ├── VCSubmissionServiceImplTest.class
+│       │               │       ├── VCVerificationServiceImplTest$VerifyTests.class
+│       │               │       ├── VCVerificationServiceImplTest$VerifyV2Tests.class
+│       │               │       ├── VCVerificationServiceImplTest.class
+│       │               │       ├── VerifiablePresentationRequestServiceImplTest.class
+│       │               │       ├── VerifiablePresentationSubmissionServiceImplTest.class
+│       │               │       └── VPDefinitionServiceImplTest.class
+│       │               ├── shared
+│       │               │   └── ConstantsTest.class
+│       │               └── utils
+│       │                   ├── DIDDocumentUtilTest.class
+│       │                   ├── SecurityUtilsTest.class
+│       │                   └── UtilsTest.class
+│       ├── verify-service-0.17.0.jar
+│       ├── verify-service-0.17.0.jar.original
+│       ├── verify-service-0.17.0-javadoc.jar
+│       └── verify-service-0.17.0-sources.jar
 └── verify-ui
     ├── babel.config.js
+    ├── build
+    │   ├── asset-manifest.json
+    │   ├── assets
+    │   │   ├── cert2.png
+    │   │   ├── cert.png
+    │   │   ├── images
+    │   │   │   ├── inji_verify.svg
+    │   │   │   └── under_construction.svg
+    │   │   └── inji.png
+    │   ├── env.config.js
+    │   ├── favicon180.png
+    │   ├── favicon192.png
+    │   ├── favicon512.png
+    │   ├── favicon.ico
+    │   ├── index.html
+    │   ├── manifest.json
+    │   ├── robots.txt
+    │   ├── static
+    │   │   ├── css
+    │   │   │   ├── main.70988396.css
+    │   │   │   └── main.70988396.css.map
+    │   │   ├── js
+    │   │   │   ├── 453.8d05219a.chunk.js
+    │   │   │   ├── 453.8d05219a.chunk.js.map
+    │   │   │   ├── main.743be8aa.js
+    │   │   │   ├── main.743be8aa.js.LICENSE.txt
+    │   │   │   └── main.743be8aa.js.map
+    │   │   └── media
+    │   │       ├── arrow-down.47b274c033417fb1ed42366d24d9ff84.svg
+    │   │       ├── arrow-down.ae87d348bfb629dc1aa44e16c707f2f1.svg
+    │   │       ├── arrow-down.f583266b53578262477206aba42715da.svg
+    │   │       ├── arrow-up.2b356a52a3f7c867c2a0976eec80c35e.svg
+    │   │       ├── arrow-up.2ec73e78f4841c95f44064d7c7a3926c.svg
+    │   │       ├── arrow-up.f9a436413d7c01d3f229fdce77a1a076.svg
+    │   │       ├── camera-access-denied-icon.41ab5ecf04fbc7e6d7ba29f05229e1a9.svg
+    │   │       ├── camera-access-denied-icon.5453b3d402c97681a66169a273acd4aa.svg
+    │   │       ├── camera-access-denied-icon.61e2d9e00e6490ab12486e879eeb390c.svg
+    │   │       ├── check.3489c2850b225a0e548d1bc895556529.svg
+    │   │       ├── check.467a1636c304a03e88a4626e0de84bbd.svg
+    │   │       ├── check.d288dfda4e4b3c6a94ef367c59d3311e.svg
+    │   │       ├── close_icon.3b4ba894f5f99bba1c38f56d8690e8cc.svg
+    │   │       ├── document.32b21a80b1df5541483f3161ec13ed52.svg
+    │   │       ├── document.37c5ac4d23d75afb4a19f41b01cbaf44.svg
+    │   │       ├── document.54349627a0120f880673b0ef8a66ce03.svg
+    │   │       ├── download.1a9351922871e745b70fdce1fee37e11.svg
+    │   │       ├── download.df7697a28fe653ff7e4c4233bca25f9b.svg
+    │   │       ├── filter-lines.cd469c08747a55404e7ad4283a76fe04.svg
+    │   │       ├── globe.4b3071f7e33b5f4a16190f7ec95a8ba5.svg
+    │   │       ├── globe.c6651999f531cc56ded0b1fc3708ac4d.svg
+    │   │       ├── globe.de55130d94e0956335646651adb1a014.svg
+    │   │       ├── gradient-scan-icon.2b59dc211083513ff8c1d9bc6638ccfc.svg
+    │   │       ├── gradient-scan-icon.62a0d67327132bba01bea22c12d9670b.svg
+    │   │       ├── gradient-scan-icon.65623edcf29d9b7ec7ad9e85787670db.svg
+    │   │       ├── gradient-upload-icon.0fd7aad970d43f973b1554688c8c95b5.svg
+    │   │       ├── gradient-upload-icon.5b38ab896961f44bfd1752f6b344bf5e.svg
+    │   │       ├── gradient-upload-icon.e614e71bb169fc29d72201f6f404105b.svg
+    │   │       ├── hamburger-menu.60f58cf1db80f80e55ea82a29ee274f4.svg
+    │   │       ├── hamburger-menu.f121a9d86189296b62aea826adfa0ee9.svg
+    │   │       ├── inji-verify.9aee12f27a49f205f1b0a3428f2a65b4.svg
+    │   │       ├── logo.49f0304034fdc0188954388dd28e86d6.svg
+    │   │       ├── logo.53fbc3e54041c006e91d0bc9aac9cc7f.svg
+    │   │       ├── logo.fe9bc1161fa8766056bdbe740bc7e9ff.svg
+    │   │       ├── new-tab.0268e45eb687545dcb8420c0f2443147.svg
+    │   │       ├── qr-code-icon.6db54fb27eaaa514a8d90400775cccf8.svg
+    │   │       ├── qr-code-icon.84b7767be77b0533796cc8e620258a47.svg
+    │   │       ├── qr-code-icon.e20d145ddc325242f349aa44bc919911.svg
+    │   │       ├── qr-code-outline.5bfe48239d90f6ee600690778e6d937d.svg
+    │   │       ├── qr-code-outline.665295fbb3a808e6a6ad303ec3728ee1.svg
+    │   │       ├── re-generate.7022fc2652deb4f833ca6099846e6454.svg
+    │   │       ├── re-generate.d95762d33d5a5fdf2870a62183bc3eb7.svg
+    │   │       ├── scanner-outline.4202dd17612ec821c32eb80f5b2bb109.svg
+    │   │       ├── scanner-outline.5deb395f8ec1cb551feaa56c654ad5eb.svg
+    │   │       ├── scanner-outline.d2706b26158565947dc5c1b688bb0d86.svg
+    │   │       ├── search.e234529e523292ec5bcbdb73fdcf078d.svg
+    │   │       ├── sharable-link.c4eca5a1a2d01b32a54c30691dc7841b.svg
+    │   │       ├── under-construction.1bb28b1e103dbe157fab10714d976f6a.svg
+    │   │       ├── vector-arrow-down.7b0b6f31e747668b408b5f6b4adab96f.svg
+    │   │       ├── vector-arrow-up.8f51720d3b14ee9d130aeb2a8024bfbc.svg
+    │   │       ├── vector-collapse.25ece5a9f3948dfc2bf4e13f545506fe.svg
+    │   │       ├── vector-collapse.50e6c29c6ad6f92bd947f1dcdb9fb688.svg
+    │   │       ├── vector-collapse.7b258dbc9442ecdaea221db241319ec2.svg
+    │   │       ├── vector-download.3119ef2dc192a931b0e678a65a858478.svg
+    │   │       ├── vector-download.7b7d19181b20c5c117a4a986e25ae0cc.svg
+    │   │       ├── vector-download.841849bb7dd371fff872ecbb3d62124d.svg
+    │   │       ├── vector-expand.3d0947c74f4fb8d82a9464d7b56016b0.svg
+    │   │       ├── vector-expand.4ffeaa66ef07e05f700f5239dcffebe6.svg
+    │   │       ├── vector-expand.8c7d4f71c53d08b7a221c553cc6f3f2a.svg
+    │   │       ├── vector-icon-outline.010f2e3b4c94d4ba9ca877470b0f77aa.svg
+    │   │       ├── vector-icon-outline.3c058f7a71b83a99167623b9e64c26c7.svg
+    │   │       ├── vector-icon-outline.d6e219cd2a96c438c4436f61636dfcce.svg
+    │   │       ├── verification-failed-icon.57408542530dc224a4c1744a382ea590.svg
+    │   │       ├── verification-failed-icon.756e044466eb9d66a3c48cccd5db729b.svg
+    │   │       ├── verification-success-icon.bc8256be130a8fa32f66e1478514b3c8.svg
+    │   │       ├── verification-success-icon.dc290b8100fc5556d37b053d76990593.svg
+    │   │       ├── white-download.17f61b2427ad4396c598148b56345b33.svg
+    │   │       ├── white-regenerate.cc5eb10ca417fda0cb64b9ffe7819773.svg
+    │   │       ├── white-scan-icon.b5346452ab7c9dea23712df047d8ec3b.svg
+    │   │       └── white-upload-icon.485f534ccaf5139e7b58ec0473e3672a.svg
+    │   └── theme.config.js
     ├── config-overrides.js
     ├── configure_start_local.sh
     ├── configure_start.sh
@@ -11145,19 +11829,6 @@
     │   │   ├── index.d.ts
     │   │   ├── index.js
     │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   └── picomatch
-    │   │   │       ├── CHANGELOG.md
-    │   │   │       ├── index.js
-    │   │   │       ├── lib
-    │   │   │       │   ├── constants.js
-    │   │   │       │   ├── parse.js
-    │   │   │       │   ├── picomatch.js
-    │   │   │       │   ├── scan.js
-    │   │   │       │   └── utils.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── package.json
-    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── any-promise
@@ -12186,12 +12857,6 @@
     │   │   │   │       ├── import-meta-resolve.js
     │   │   │   │       └── import-meta-resolve.js.map
     │   │   │   ├── LICENSE
-    │   │   │   ├── node_modules
-    │   │   │   │   └── convert-source-map
-    │   │   │   │       ├── index.js
-    │   │   │   │       ├── LICENSE
-    │   │   │   │       ├── package.json
-    │   │   │   │       └── README.md
     │   │   │   ├── package.json
     │   │   │   ├── README.md
     │   │   │   └── src
@@ -12296,9 +12961,9 @@
     │   │   │   │   │   ├── index.js
     │   │   │   │   │   ├── index.js.map
     │   │   │   │   │   ├── parentheses.js
-    │   │   │   │   │   ├── parentheses.js.map
-    │   │   │   │   │   ├── whitespace.js
-    │   │   │   │   │   └── whitespace.js.map
+    │   │   │   │   │   └── parentheses.js.map
+    │   │   │   │   ├── nodes.js
+    │   │   │   │   ├── nodes.js.map
     │   │   │   │   ├── printer.js
     │   │   │   │   ├── printer.js.map
     │   │   │   │   ├── source-map.js
@@ -13384,6 +14049,26 @@
     │   │   │   │   ├── index.js
     │   │   │   │   └── index.js.map
     │   │   │   ├── LICENSE
+    │   │   │   ├── node_modules
+    │   │   │   │   └── babel-plugin-polyfill-corejs3
+    │   │   │   │       ├── core-js-compat
+    │   │   │   │       │   ├── data.js
+    │   │   │   │       │   ├── entries.js
+    │   │   │   │       │   ├── get-modules-list-for-target-version.js
+    │   │   │   │       │   └── README.md
+    │   │   │   │       ├── esm
+    │   │   │   │       │   ├── index.mjs
+    │   │   │   │       │   └── index.mjs.map
+    │   │   │   │       ├── lib
+    │   │   │   │       │   ├── babel-runtime-corejs3-paths.js
+    │   │   │   │       │   ├── built-in-definitions.js
+    │   │   │   │       │   ├── index.js
+    │   │   │   │       │   ├── shipped-proposals.js
+    │   │   │   │       │   ├── usage-filters.js
+    │   │   │   │       │   └── utils.js
+    │   │   │   │       ├── LICENSE
+    │   │   │   │       ├── package.json
+    │   │   │   │       └── README.md
     │   │   │   ├── package.json
     │   │   │   ├── README.md
     │   │   │   └── src
@@ -14436,15 +15121,51 @@
     │   │   ├── LICENSE-ASF-2.0.txt
     │   │   ├── package.json
     │   │   └── README.md
+    │   ├── base58-universal
+    │   │   ├── CHANGELOG.md
+    │   │   ├── lib
+    │   │   │   ├── baseN.js
+    │   │   │   └── index.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   └── README.md
+    │   ├── base64url
+    │   │   ├── dist
+    │   │   │   ├── base64url.d.ts
+    │   │   │   ├── base64url.js
+    │   │   │   ├── pad-string.d.ts
+    │   │   │   └── pad-string.js
+    │   │   ├── index.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   └── readme.md
+    │   ├── base64url-universal
+    │   │   ├── lib
+    │   │   │   ├── base64url.js
+    │   │   │   ├── browser.js
+    │   │   │   └── index.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   └── README.md
     │   ├── baseline-browser-mapping
     │   │   ├── dist
-    │   │   │   ├── cli.js
+    │   │   │   ├── cli.cjs
     │   │   │   ├── index.cjs
     │   │   │   ├── index.d.ts
     │   │   │   └── index.js
     │   │   ├── LICENSE.txt
     │   │   ├── package.json
     │   │   └── README.md
+    │   ├── base-x
+    │   │   ├── LICENSE.md
+    │   │   ├── package.json
+    │   │   ├── README.md
+    │   │   └── src
+    │   │       ├── cjs
+    │   │       │   ├── index.cjs
+    │   │       │   └── index.d.ts
+    │   │       └── esm
+    │   │           └── index.js
     │   ├── batch
     │   │   ├── component.json
     │   │   ├── History.md
@@ -14768,6 +15489,16 @@
     │   │   ├── package.json
     │   │   ├── parse.js
     │   │   └── README.md
+    │   ├── bs58
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   ├── README.md
+    │   │   └── src
+    │   │       ├── cjs
+    │   │       │   ├── index.cjs
+    │   │       │   └── index.d.ts
+    │   │       └── esm
+    │   │           └── index.js
     │   ├── bser
     │   │   ├── index.js
     │   │   ├── package.json
@@ -15123,6 +15854,7 @@
     │   │   │   │   ├── custom-elements.js
     │   │   │   │   ├── custom-elementsv1.js
     │   │   │   │   ├── customevent.js
+    │   │   │   │   ├── customizable-select.js
     │   │   │   │   ├── datalist.js
     │   │   │   │   ├── dataset.js
     │   │   │   │   ├── datauri.js
@@ -15269,6 +16001,7 @@
     │   │   │   │   ├── link-rel-preload.js
     │   │   │   │   ├── link-rel-prerender.js
     │   │   │   │   ├── loading-lazy-attr.js
+    │   │   │   │   ├── loading-lazy-media.js
     │   │   │   │   ├── localecompare.js
     │   │   │   │   ├── magnetometer.js
     │   │   │   │   ├── matchesselector.js
@@ -15371,7 +16104,6 @@
     │   │   │   │   ├── scrollintoview.js
     │   │   │   │   ├── sdch.js
     │   │   │   │   ├── selection-api.js
-    │   │   │   │   ├── selectlist.js
     │   │   │   │   ├── server-timing.js
     │   │   │   │   ├── serviceworkers.js
     │   │   │   │   ├── setimmediate.js
@@ -15750,6 +16482,33 @@
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
+    │   ├── canonicalize
+    │   │   ├── bin
+    │   │   │   └── canonicalize.js
+    │   │   ├── examples
+    │   │   │   └── example.js
+    │   │   ├── lib
+    │   │   │   ├── canonicalize.d.ts
+    │   │   │   └── canonicalize.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   ├── README.md
+    │   │   └── test
+    │   │       ├── simpletests.js
+    │   │       ├── testdata
+    │   │       │   ├── input
+    │   │       │   │   ├── arrays.json
+    │   │       │   │   ├── french.json
+    │   │       │   │   ├── structures.json
+    │   │       │   │   ├── values.json
+    │   │       │   │   └── weird.json
+    │   │       │   └── output
+    │   │       │       ├── arrays.json
+    │   │       │       ├── french.json
+    │   │       │       ├── structures.json
+    │   │       │       ├── values.json
+    │   │       │       └── weird.json
+    │   │       └── test.js
     │   ├── case-sensitive-paths-webpack-plugin
     │   │   ├── CHANGELOG.md
     │   │   ├── index.js
@@ -15757,19 +16516,14 @@
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── @cbor-extract
-    │   │   ├── cbor-extract-darwin-arm64
-    │   │   ├── cbor-extract-darwin-x64
-    │   │   ├── cbor-extract-linux-arm
-    │   │   ├── cbor-extract-linux-arm64
-    │   │   ├── cbor-extract-linux-x64
-    │   │   │   ├── index.js
-    │   │   │   ├── node.abi115.glibc.node
-    │   │   │   ├── node.abi115.musl.node
-    │   │   │   ├── node.napi.glibc.node
-    │   │   │   ├── node.napi.musl.node
-    │   │   │   ├── package.json
-    │   │   │   └── README.md
-    │   │   └── cbor-extract-win32-x64
+    │   │   └── cbor-extract-linux-x64
+    │   │       ├── index.js
+    │   │       ├── node.abi137.glibc.node
+    │   │       ├── node.abi137.musl.node
+    │   │       ├── node.napi.glibc.node
+    │   │       ├── node.napi.musl.node
+    │   │       ├── package.json
+    │   │       └── README.md
     │   ├── cbor-extract
     │   │   ├── bin
     │   │   │   └── download-prebuilds.js
@@ -17281,6 +18035,8 @@
     │   │   │   │   ├── stringify.js
     │   │   │   │   └── to-string-tag.js
     │   │   │   ├── map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   ├── group-by.js
     │   │   │   │   └── index.js
     │   │   │   ├── math
@@ -17553,6 +18309,8 @@
     │   │   │   │   └── with.js
     │   │   │   ├── unescape.js
     │   │   │   ├── weak-map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   └── index.js
     │   │   │   └── weak-set
     │   │   │       └── index.js
@@ -18926,9 +19684,7 @@
     │   │   │   ├── array-sort.js
     │   │   │   ├── array-species-constructor.js
     │   │   │   ├── array-species-create.js
-    │   │   │   ├── array-to-reversed.js
     │   │   │   ├── array-unique-by.js
-    │   │   │   ├── array-with.js
     │   │   │   ├── a-set.js
     │   │   │   ├── a-string.js
     │   │   │   ├── async-from-sync-iterator.js
@@ -19305,6 +20061,8 @@
     │   │   │   ├── es.json.stringify.js
     │   │   │   ├── es.json.to-string-tag.js
     │   │   │   ├── es.map.constructor.js
+    │   │   │   ├── es.map.get-or-insert-computed.js
+    │   │   │   ├── es.map.get-or-insert.js
     │   │   │   ├── es.map.group-by.js
     │   │   │   ├── es.map.js
     │   │   │   ├── es.math.acosh.js
@@ -19742,6 +20500,8 @@
     │   │   │   ├── es.uint8-array.to-hex.js
     │   │   │   ├── es.unescape.js
     │   │   │   ├── es.weak-map.constructor.js
+    │   │   │   ├── es.weak-map.get-or-insert-computed.js
+    │   │   │   ├── es.weak-map.get-or-insert.js
     │   │   │   ├── es.weak-map.js
     │   │   │   ├── es.weak-set.constructor.js
     │   │   │   ├── es.weak-set.js
@@ -20088,6 +20848,8 @@
     │   │   │   │   ├── stringify.js
     │   │   │   │   └── to-string-tag.js
     │   │   │   ├── map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   ├── group-by.js
     │   │   │   │   └── index.js
     │   │   │   ├── math
@@ -20373,6 +21135,8 @@
     │   │   │   ├── url-search-params
     │   │   │   │   └── index.js
     │   │   │   ├── weak-map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   └── index.js
     │   │   │   └── weak-set
     │   │   │       └── index.js
@@ -21160,6 +21924,8 @@
     │   │   │   │   ├── stringify.js
     │   │   │   │   └── to-string-tag.js
     │   │   │   ├── map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   ├── group-by.js
     │   │   │   │   └── index.js
     │   │   │   ├── math
@@ -21432,6 +22198,8 @@
     │   │   │   │   └── with.js
     │   │   │   ├── unescape.js
     │   │   │   ├── weak-map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   └── index.js
     │   │   │   └── weak-set
     │   │   │       └── index.js
@@ -22805,9 +23573,7 @@
     │   │   │   ├── array-sort.js
     │   │   │   ├── array-species-constructor.js
     │   │   │   ├── array-species-create.js
-    │   │   │   ├── array-to-reversed.js
     │   │   │   ├── array-unique-by.js
-    │   │   │   ├── array-with.js
     │   │   │   ├── a-set.js
     │   │   │   ├── a-string.js
     │   │   │   ├── async-from-sync-iterator.js
@@ -23184,6 +23950,8 @@
     │   │   │   ├── es.json.stringify.js
     │   │   │   ├── es.json.to-string-tag.js
     │   │   │   ├── es.map.constructor.js
+    │   │   │   ├── es.map.get-or-insert-computed.js
+    │   │   │   ├── es.map.get-or-insert.js
     │   │   │   ├── es.map.group-by.js
     │   │   │   ├── es.map.js
     │   │   │   ├── es.math.acosh.js
@@ -23621,6 +24389,8 @@
     │   │   │   ├── es.uint8-array.to-hex.js
     │   │   │   ├── es.unescape.js
     │   │   │   ├── es.weak-map.constructor.js
+    │   │   │   ├── es.weak-map.get-or-insert-computed.js
+    │   │   │   ├── es.weak-map.get-or-insert.js
     │   │   │   ├── es.weak-map.js
     │   │   │   ├── es.weak-set.constructor.js
     │   │   │   ├── es.weak-set.js
@@ -23967,6 +24737,8 @@
     │   │   │   │   ├── stringify.js
     │   │   │   │   └── to-string-tag.js
     │   │   │   ├── map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   ├── group-by.js
     │   │   │   │   └── index.js
     │   │   │   ├── math
@@ -24252,6 +25024,8 @@
     │   │   │   ├── url-search-params
     │   │   │   │   └── index.js
     │   │   │   ├── weak-map
+    │   │   │   │   ├── get-or-insert-computed.js
+    │   │   │   │   ├── get-or-insert.js
     │   │   │   │   └── index.js
     │   │   │   └── weak-set
     │   │   │       └── index.js
@@ -24325,71 +25099,6 @@
     │   │   │   ├── types.js
     │   │   │   └── types.js.map
     │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   └── yaml
-    │   │   │       ├── browser
-    │   │   │       │   ├── dist
-    │   │   │       │   │   ├── index.js
-    │   │   │       │   │   ├── legacy-exports.js
-    │   │   │       │   │   ├── package.json
-    │   │   │       │   │   ├── parse-cst.js
-    │   │   │       │   │   ├── PlainValue-b8036b75.js
-    │   │   │       │   │   ├── resolveSeq-492ab440.js
-    │   │   │       │   │   ├── Schema-e94716c8.js
-    │   │   │       │   │   ├── types.js
-    │   │   │       │   │   ├── util.js
-    │   │   │       │   │   └── warnings-df54cb69.js
-    │   │   │       │   ├── index.js
-    │   │   │       │   ├── map.js
-    │   │   │       │   ├── pair.js
-    │   │   │       │   ├── parse-cst.js
-    │   │   │       │   ├── scalar.js
-    │   │   │       │   ├── schema.js
-    │   │   │       │   ├── seq.js
-    │   │   │       │   ├── types
-    │   │   │       │   │   ├── binary.js
-    │   │   │       │   │   ├── omap.js
-    │   │   │       │   │   ├── pairs.js
-    │   │   │       │   │   ├── set.js
-    │   │   │       │   │   └── timestamp.js
-    │   │   │       │   ├── types.js
-    │   │   │       │   └── util.js
-    │   │   │       ├── dist
-    │   │   │       │   ├── Document-9b4560a1.js
-    │   │   │       │   ├── index.js
-    │   │   │       │   ├── legacy-exports.js
-    │   │   │       │   ├── parse-cst.js
-    │   │   │       │   ├── PlainValue-ec8e588e.js
-    │   │   │       │   ├── resolveSeq-d03cb037.js
-    │   │   │       │   ├── Schema-88e323a7.js
-    │   │   │       │   ├── test-events.js
-    │   │   │       │   ├── types.js
-    │   │   │       │   ├── util.js
-    │   │   │       │   └── warnings-1000a372.js
-    │   │   │       ├── index.d.ts
-    │   │   │       ├── index.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── map.js
-    │   │   │       ├── package.json
-    │   │   │       ├── pair.js
-    │   │   │       ├── parse-cst.d.ts
-    │   │   │       ├── parse-cst.js
-    │   │   │       ├── README.md
-    │   │   │       ├── scalar.js
-    │   │   │       ├── schema.js
-    │   │   │       ├── seq.js
-    │   │   │       ├── types
-    │   │   │       │   ├── binary.js
-    │   │   │       │   ├── omap.js
-    │   │   │       │   ├── pairs.js
-    │   │   │       │   ├── set.js
-    │   │   │       │   └── timestamp.js
-    │   │   │       ├── types.d.ts
-    │   │   │       ├── types.js
-    │   │   │       ├── types.mjs
-    │   │   │       ├── util.d.ts
-    │   │   │       ├── util.js
-    │   │   │       └── util.mjs
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── create-jest
@@ -24416,6 +25125,14 @@
     │   │   │       ├── escape.js
     │   │   │       ├── readShebang.js
     │   │   │       └── resolveCommand.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   └── README.md
+    │   ├── crypto-ld
+    │   │   ├── lib
+    │   │   │   ├── CryptoLD.js
+    │   │   │   ├── index.js
+    │   │   │   └── LDKeyPair.js
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
@@ -24646,71 +25363,6 @@
     │   │       └── utils.d.ts
     │   ├── cssnano
     │   │   ├── LICENSE-MIT
-    │   │   ├── node_modules
-    │   │   │   └── yaml
-    │   │   │       ├── browser
-    │   │   │       │   ├── dist
-    │   │   │       │   │   ├── index.js
-    │   │   │       │   │   ├── legacy-exports.js
-    │   │   │       │   │   ├── package.json
-    │   │   │       │   │   ├── parse-cst.js
-    │   │   │       │   │   ├── PlainValue-b8036b75.js
-    │   │   │       │   │   ├── resolveSeq-492ab440.js
-    │   │   │       │   │   ├── Schema-e94716c8.js
-    │   │   │       │   │   ├── types.js
-    │   │   │       │   │   ├── util.js
-    │   │   │       │   │   └── warnings-df54cb69.js
-    │   │   │       │   ├── index.js
-    │   │   │       │   ├── map.js
-    │   │   │       │   ├── pair.js
-    │   │   │       │   ├── parse-cst.js
-    │   │   │       │   ├── scalar.js
-    │   │   │       │   ├── schema.js
-    │   │   │       │   ├── seq.js
-    │   │   │       │   ├── types
-    │   │   │       │   │   ├── binary.js
-    │   │   │       │   │   ├── omap.js
-    │   │   │       │   │   ├── pairs.js
-    │   │   │       │   │   ├── set.js
-    │   │   │       │   │   └── timestamp.js
-    │   │   │       │   ├── types.js
-    │   │   │       │   └── util.js
-    │   │   │       ├── dist
-    │   │   │       │   ├── Document-9b4560a1.js
-    │   │   │       │   ├── index.js
-    │   │   │       │   ├── legacy-exports.js
-    │   │   │       │   ├── parse-cst.js
-    │   │   │       │   ├── PlainValue-ec8e588e.js
-    │   │   │       │   ├── resolveSeq-d03cb037.js
-    │   │   │       │   ├── Schema-88e323a7.js
-    │   │   │       │   ├── test-events.js
-    │   │   │       │   ├── types.js
-    │   │   │       │   ├── util.js
-    │   │   │       │   └── warnings-1000a372.js
-    │   │   │       ├── index.d.ts
-    │   │   │       ├── index.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── map.js
-    │   │   │       ├── package.json
-    │   │   │       ├── pair.js
-    │   │   │       ├── parse-cst.d.ts
-    │   │   │       ├── parse-cst.js
-    │   │   │       ├── README.md
-    │   │   │       ├── scalar.js
-    │   │   │       ├── schema.js
-    │   │   │       ├── seq.js
-    │   │   │       ├── types
-    │   │   │       │   ├── binary.js
-    │   │   │       │   ├── omap.js
-    │   │   │       │   ├── pairs.js
-    │   │   │       │   ├── set.js
-    │   │   │       │   └── timestamp.js
-    │   │   │       ├── types.d.ts
-    │   │   │       ├── types.js
-    │   │   │       ├── types.mjs
-    │   │   │       ├── util.d.ts
-    │   │   │       ├── util.js
-    │   │   │       └── util.mjs
     │   │   ├── package.json
     │   │   ├── README.md
     │   │   ├── src
@@ -25886,6 +26538,91 @@
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
+    │   ├── @digitalbazaar
+    │   │   ├── credentials-context
+    │   │   │   ├── contexts
+    │   │   │   │   ├── undefined-terms-v2.jsonld
+    │   │   │   │   ├── v1.jsonld
+    │   │   │   │   └── v2.jsonld
+    │   │   │   ├── dist
+    │   │   │   │   ├── main.cjs
+    │   │   │   │   └── main.cjs.LICENSE.txt
+    │   │   │   ├── lib
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── undefined-terms-v2.js
+    │   │   │   │   ├── v1.js
+    │   │   │   │   └── v2.js
+    │   │   │   ├── LICENSE.md
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   ├── ed25519-multikey
+    │   │   │   ├── lib
+    │   │   │   │   ├── constants.js
+    │   │   │   │   ├── ed25519-browser.js
+    │   │   │   │   ├── ed25519.js
+    │   │   │   │   ├── factory.js
+    │   │   │   │   ├── helpers.js
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── keyPairTranslationMap.js
+    │   │   │   │   ├── keyPairTranslator.js
+    │   │   │   │   ├── serialize.js
+    │   │   │   │   └── validators.js
+    │   │   │   ├── LICENSE
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   ├── ed25519-signature-2020
+    │   │   │   ├── lib
+    │   │   │   │   ├── Ed25519Signature2020.js
+    │   │   │   │   └── index.js
+    │   │   │   ├── LICENSE
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   ├── ed25519-verification-key-2020
+    │   │   │   ├── lib
+    │   │   │   │   ├── ed25519-browser.js
+    │   │   │   │   ├── ed25519.js
+    │   │   │   │   ├── Ed25519VerificationKey2020.js
+    │   │   │   │   ├── index.js
+    │   │   │   │   └── validators.js
+    │   │   │   ├── LICENSE
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   ├── http-client
+    │   │   │   ├── dist
+    │   │   │   │   └── cjs
+    │   │   │   │       └── index.cjs
+    │   │   │   ├── lib
+    │   │   │   │   ├── agentCompatibility-browser.js
+    │   │   │   │   ├── agentCompatibility.js
+    │   │   │   │   ├── deferred.js
+    │   │   │   │   ├── httpClient.js
+    │   │   │   │   └── index.js
+    │   │   │   ├── LICENSE
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   ├── security-context
+    │   │   │   ├── dist
+    │   │   │   │   ├── context.esm.js
+    │   │   │   │   └── context.js
+    │   │   │   ├── js
+    │   │   │   │   ├── constants.js
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── security-v1.js
+    │   │   │   │   └── security-v2.js
+    │   │   │   ├── LICENSE
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   └── vc
+    │   │       ├── lib
+    │   │       │   ├── contexts
+    │   │       │   │   └── index.js
+    │   │       │   ├── CredentialIssuancePurpose.js
+    │   │       │   ├── documentLoader.js
+    │   │       │   ├── helpers.js
+    │   │       │   └── index.js
+    │   │       ├── LICENSE
+    │   │       ├── package.json
+    │   │       └── README.md
     │   ├── dijkstrajs
     │   │   ├── CONTRIBUTING.md
     │   │   ├── dijkstra.js
@@ -26519,6 +27256,22 @@
     │   │   ├── README.md
     │   │   └── test
     │   │       └── index.js
+    │   ├── ed25519-signature-2020-context
+    │   │   ├── CHANGELOG.md
+    │   │   ├── contexts
+    │   │   │   ├── ed25519-signature-2020-v1.jsonld
+    │   │   │   └── README.md
+    │   │   ├── dist
+    │   │   │   ├── context.esm.js
+    │   │   │   └── context.js
+    │   │   ├── js
+    │   │   │   ├── constants.js
+    │   │   │   ├── context.js
+    │   │   │   ├── documentLoader.js
+    │   │   │   └── index.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   └── README.md
     │   ├── ee-first
     │   │   ├── index.js
     │   │   ├── LICENSE
@@ -26588,6 +27341,12 @@
     │   │   │   │   ├── emotion-babel-plugin.cjs.mjs
     │   │   │   │   └── emotion-babel-plugin.esm.js
     │   │   │   ├── LICENSE
+    │   │   │   ├── node_modules
+    │   │   │   │   └── convert-source-map
+    │   │   │   │       ├── index.js
+    │   │   │   │       ├── LICENSE
+    │   │   │   │       ├── package.json
+    │   │   │   │       └── README.md
     │   │   │   ├── package.json
     │   │   │   ├── README.md
     │   │   │   └── src
@@ -27100,6 +27859,7 @@
     │   │   ├── lib
     │   │   │   ├── AliasFieldPlugin.js
     │   │   │   ├── AliasPlugin.js
+    │   │   │   ├── AliasUtils.js
     │   │   │   ├── AppendPlugin.js
     │   │   │   ├── CachedInputFileSystem.js
     │   │   │   ├── CloneBasenamePlugin.js
@@ -27123,6 +27883,7 @@
     │   │   │   ├── ModulesInHierachicDirectoriesPlugin.js
     │   │   │   ├── ModulesInHierarchicalDirectoriesPlugin.js
     │   │   │   ├── ModulesInRootPlugin.js
+    │   │   │   ├── ModulesUtils.js
     │   │   │   ├── NextPlugin.js
     │   │   │   ├── ParsePlugin.js
     │   │   │   ├── PnpPlugin.js
@@ -27135,15 +27896,18 @@
     │   │   │   ├── SymlinkPlugin.js
     │   │   │   ├── SyncAsyncFileSystemDecorator.js
     │   │   │   ├── TryNextPlugin.js
+    │   │   │   ├── TsconfigPathsPlugin.js
     │   │   │   ├── UnsafeCachePlugin.js
     │   │   │   ├── UseFilePlugin.js
     │   │   │   └── util
     │   │   │       ├── entrypoints.js
+    │   │   │       ├── fs.js
     │   │   │       ├── identifier.js
     │   │   │       ├── memoize.js
     │   │   │       ├── module-browser.js
     │   │   │       ├── path.js
-    │   │   │       └── process-browser.js
+    │   │   │       ├── process-browser.js
+    │   │   │       └── strip-json-comments.js
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   ├── README.md
@@ -29741,74 +30505,29 @@
     │   │   ├── escodegen.js
     │   │   ├── LICENSE.BSD
     │   │   ├── node_modules
-    │   │   │   ├── estraverse
-    │   │   │   │   ├── estraverse.js
-    │   │   │   │   ├── gulpfile.js
-    │   │   │   │   ├── LICENSE.BSD
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── levn
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── cast.js
-    │   │   │   │   │   ├── coerce.js
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   ├── parse.js
-    │   │   │   │   │   └── parse-string.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── optionator
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── help.js
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   └── util.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── prelude-ls
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── Func.js
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   ├── List.js
-    │   │   │   │   │   ├── Num.js
-    │   │   │   │   │   ├── Obj.js
-    │   │   │   │   │   └── Str.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── source-map
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── dist
-    │   │   │   │   │   ├── source-map.debug.js
-    │   │   │   │   │   ├── source-map.js
-    │   │   │   │   │   ├── source-map.min.js
-    │   │   │   │   │   └── source-map.min.js.map
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── array-set.js
-    │   │   │   │   │   ├── base64.js
-    │   │   │   │   │   ├── base64-vlq.js
-    │   │   │   │   │   ├── binary-search.js
-    │   │   │   │   │   ├── mapping-list.js
-    │   │   │   │   │   ├── quick-sort.js
-    │   │   │   │   │   ├── source-map-consumer.js
-    │   │   │   │   │   ├── source-map-generator.js
-    │   │   │   │   │   ├── source-node.js
-    │   │   │   │   │   └── util.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   ├── README.md
-    │   │   │   │   ├── source-map.d.ts
-    │   │   │   │   └── source-map.js
-    │   │   │   └── type-check
+    │   │   │   └── source-map
+    │   │   │       ├── CHANGELOG.md
+    │   │   │       ├── dist
+    │   │   │       │   ├── source-map.debug.js
+    │   │   │       │   ├── source-map.js
+    │   │   │       │   ├── source-map.min.js
+    │   │   │       │   └── source-map.min.js.map
     │   │   │       ├── lib
-    │   │   │       │   ├── check.js
-    │   │   │       │   ├── index.js
-    │   │   │       │   └── parse-type.js
+    │   │   │       │   ├── array-set.js
+    │   │   │       │   ├── base64.js
+    │   │   │       │   ├── base64-vlq.js
+    │   │   │       │   ├── binary-search.js
+    │   │   │       │   ├── mapping-list.js
+    │   │   │       │   ├── quick-sort.js
+    │   │   │       │   ├── source-map-consumer.js
+    │   │   │       │   ├── source-map-generator.js
+    │   │   │       │   ├── source-node.js
+    │   │   │       │   └── util.js
     │   │   │       ├── LICENSE
     │   │   │       ├── package.json
-    │   │   │       └── README.md
+    │   │   │       ├── README.md
+    │   │   │       ├── source-map.d.ts
+    │   │   │       └── source-map.js
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── es-define-property
@@ -29942,6 +30661,12 @@
     │   │   │   ├── index.js
     │   │   │   ├── polyfill.js
     │   │   │   └── shim.js
+    │   │   ├── Iterator.prototype.includes
+    │   │   │   ├── auto.js
+    │   │   │   ├── implementation.js
+    │   │   │   ├── index.js
+    │   │   │   ├── polyfill.js
+    │   │   │   └── shim.js
     │   │   ├── Iterator.prototype.map
     │   │   │   ├── auto.js
     │   │   │   ├── implementation.js
@@ -30003,6 +30728,7 @@
     │   │   │   ├── Iterator.prototype.find.js
     │   │   │   ├── Iterator.prototype.flatMap.js
     │   │   │   ├── Iterator.prototype.forEach.js
+    │   │   │   ├── Iterator.prototype.includes.js
     │   │   │   ├── Iterator.prototype.js
     │   │   │   ├── Iterator.prototype.map.js
     │   │   │   ├── Iterator.prototype.reduce.js
@@ -31933,6 +32659,7 @@
     │   │   │       ├── async.js
     │   │   │       ├── bin
     │   │   │       │   └── resolve
+    │   │   │       ├── eslint.config.mjs
     │   │   │       ├── example
     │   │   │       │   ├── async.js
     │   │   │       │   └── sync.js
@@ -31941,9 +32668,13 @@
     │   │   │       ├── lib
     │   │   │       │   ├── async.js
     │   │   │       │   ├── caller.js
+    │   │   │       │   ├── exports-resolve.js
+    │   │   │       │   ├── get-exports-category.js
     │   │   │       │   ├── homedir.js
     │   │   │       │   ├── node-modules-paths.js
     │   │   │       │   ├── normalize-options.js
+    │   │   │       │   ├── parse-package-specifier.js
+    │   │   │       │   ├── select-most-restrictive.js
     │   │   │       │   └── sync.js
     │   │   │       ├── LICENSE
     │   │   │       ├── package.json
@@ -31956,6 +32687,8 @@
     │   │   │           │   │   └── index.js
     │   │   │           │   └── index.js
     │   │   │           ├── dotdot.js
+    │   │   │           ├── exports.js
+    │   │   │           ├── exports_sync.js
     │   │   │           ├── faulty_basedir.js
     │   │   │           ├── filter.js
     │   │   │           ├── filter_sync.js
@@ -32684,15 +33417,6 @@
     │   │   ├── index.js
     │   │   ├── package.json
     │   │   └── README.md
-    │   ├── fdir
-    │   │   ├── dist
-    │   │   │   ├── index.cjs
-    │   │   │   ├── index.d.cts
-    │   │   │   ├── index.d.mts
-    │   │   │   └── index.mjs
-    │   │   ├── LICENSE
-    │   │   ├── package.json
-    │   │   └── README.md
     │   ├── file-entry-cache
     │   │   ├── cache.js
     │   │   ├── changelog.md
@@ -32710,6 +33434,7 @@
     │   │   │   │   ├── package.json
     │   │   │   │   └── README.md
     │   │   │   └── minimatch
+    │   │   │       ├── changelog.md
     │   │   │       ├── lib
     │   │   │       │   └── path.js
     │   │   │       ├── LICENSE
@@ -32988,6 +33713,11 @@
     │   │   ├── esm
     │   │   │   └── index.js
     │   │   ├── esm.js
+    │   │   ├── golang
+    │   │   │   ├── pkg
+    │   │   │   │   └── flatted
+    │   │   │   │       └── flatted.go
+    │   │   │   └── README.md
     │   │   ├── index.js
     │   │   ├── LICENSE
     │   │   ├── min.js
@@ -33593,91 +34323,27 @@
     │   │   │   │   │   ├── to-comparators.js
     │   │   │   │   │   └── valid.js
     │   │   │   │   └── README.md
-    │   │   │   ├── tapable
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── AsyncParallelBailHook.js
-    │   │   │   │   │   ├── AsyncParallelHook.js
-    │   │   │   │   │   ├── AsyncSeriesBailHook.js
-    │   │   │   │   │   ├── AsyncSeriesHook.js
-    │   │   │   │   │   ├── AsyncSeriesLoopHook.js
-    │   │   │   │   │   ├── AsyncSeriesWaterfallHook.js
-    │   │   │   │   │   ├── HookCodeFactory.js
-    │   │   │   │   │   ├── Hook.js
-    │   │   │   │   │   ├── HookMap.js
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   ├── MultiHook.js
-    │   │   │   │   │   ├── SyncBailHook.js
-    │   │   │   │   │   ├── SyncHook.js
-    │   │   │   │   │   ├── SyncLoopHook.js
-    │   │   │   │   │   ├── SyncWaterfallHook.js
-    │   │   │   │   │   └── Tapable.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   └── yaml
-    │   │   │       ├── browser
-    │   │   │       │   ├── dist
-    │   │   │       │   │   ├── index.js
-    │   │   │       │   │   ├── legacy-exports.js
-    │   │   │       │   │   ├── package.json
-    │   │   │       │   │   ├── parse-cst.js
-    │   │   │       │   │   ├── PlainValue-b8036b75.js
-    │   │   │       │   │   ├── resolveSeq-492ab440.js
-    │   │   │       │   │   ├── Schema-e94716c8.js
-    │   │   │       │   │   ├── types.js
-    │   │   │       │   │   ├── util.js
-    │   │   │       │   │   └── warnings-df54cb69.js
+    │   │   │   └── tapable
+    │   │   │       ├── lib
+    │   │   │       │   ├── AsyncParallelBailHook.js
+    │   │   │       │   ├── AsyncParallelHook.js
+    │   │   │       │   ├── AsyncSeriesBailHook.js
+    │   │   │       │   ├── AsyncSeriesHook.js
+    │   │   │       │   ├── AsyncSeriesLoopHook.js
+    │   │   │       │   ├── AsyncSeriesWaterfallHook.js
+    │   │   │       │   ├── HookCodeFactory.js
+    │   │   │       │   ├── Hook.js
+    │   │   │       │   ├── HookMap.js
     │   │   │       │   ├── index.js
-    │   │   │       │   ├── map.js
-    │   │   │       │   ├── pair.js
-    │   │   │       │   ├── parse-cst.js
-    │   │   │       │   ├── scalar.js
-    │   │   │       │   ├── schema.js
-    │   │   │       │   ├── seq.js
-    │   │   │       │   ├── types
-    │   │   │       │   │   ├── binary.js
-    │   │   │       │   │   ├── omap.js
-    │   │   │       │   │   ├── pairs.js
-    │   │   │       │   │   ├── set.js
-    │   │   │       │   │   └── timestamp.js
-    │   │   │       │   ├── types.js
-    │   │   │       │   └── util.js
-    │   │   │       ├── dist
-    │   │   │       │   ├── Document-9b4560a1.js
-    │   │   │       │   ├── index.js
-    │   │   │       │   ├── legacy-exports.js
-    │   │   │       │   ├── parse-cst.js
-    │   │   │       │   ├── PlainValue-ec8e588e.js
-    │   │   │       │   ├── resolveSeq-d03cb037.js
-    │   │   │       │   ├── Schema-88e323a7.js
-    │   │   │       │   ├── test-events.js
-    │   │   │       │   ├── types.js
-    │   │   │       │   ├── util.js
-    │   │   │       │   └── warnings-1000a372.js
-    │   │   │       ├── index.d.ts
-    │   │   │       ├── index.js
+    │   │   │       │   ├── MultiHook.js
+    │   │   │       │   ├── SyncBailHook.js
+    │   │   │       │   ├── SyncHook.js
+    │   │   │       │   ├── SyncLoopHook.js
+    │   │   │       │   ├── SyncWaterfallHook.js
+    │   │   │       │   └── Tapable.js
     │   │   │       ├── LICENSE
-    │   │   │       ├── map.js
     │   │   │       ├── package.json
-    │   │   │       ├── pair.js
-    │   │   │       ├── parse-cst.d.ts
-    │   │   │       ├── parse-cst.js
-    │   │   │       ├── README.md
-    │   │   │       ├── scalar.js
-    │   │   │       ├── schema.js
-    │   │   │       ├── seq.js
-    │   │   │       ├── types
-    │   │   │       │   ├── binary.js
-    │   │   │       │   ├── omap.js
-    │   │   │       │   ├── pairs.js
-    │   │   │       │   ├── set.js
-    │   │   │       │   └── timestamp.js
-    │   │   │       ├── types.d.ts
-    │   │   │       ├── types.js
-    │   │   │       ├── types.mjs
-    │   │   │       ├── util.d.ts
-    │   │   │       ├── util.js
-    │   │   │       └── util.mjs
+    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── form-data
@@ -33728,7 +34394,6 @@
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
-    │   ├── fsevents
     │   ├── fs-extra
     │   │   ├── lib
     │   │   │   ├── copy
@@ -34120,7 +34785,6 @@
     │   │   │   │   │   │   └── with.js
     │   │   │   │   │   ├── helpers.js
     │   │   │   │   │   ├── internal
-    │   │   │   │   │   │   ├── create-new-lookup-object.js
     │   │   │   │   │   │   ├── proto-access.js
     │   │   │   │   │   │   └── wrapHelper.js
     │   │   │   │   │   ├── logger.js
@@ -34159,7 +34823,6 @@
     │   │   │   │   │   │   └── with.js
     │   │   │   │   │   ├── helpers.js
     │   │   │   │   │   ├── internal
-    │   │   │   │   │   │   ├── create-new-lookup-object.js
     │   │   │   │   │   │   ├── proto-access.js
     │   │   │   │   │   │   └── wrapHelper.js
     │   │   │   │   │   ├── logger.js
@@ -34206,7 +34869,6 @@
     │   │   │   │   │   └── with.js
     │   │   │   │   ├── helpers.js
     │   │   │   │   ├── internal
-    │   │   │   │   │   ├── create-new-lookup-object.js
     │   │   │   │   │   ├── proto-access.js
     │   │   │   │   │   └── wrapHelper.js
     │   │   │   │   ├── logger.js
@@ -40893,6 +41555,8 @@
     │   │       │   │   │   │   │   ├── getScrollbarSize.js
     │   │       │   │   │   │   │   ├── index.d.ts
     │   │       │   │   │   │   │   ├── index.js
+    │   │       │   │   │   │   │   ├── isLayoutSupported.d.ts
+    │   │       │   │   │   │   │   ├── isLayoutSupported.js
     │   │       │   │   │   │   │   ├── isMuiElement.d.ts
     │   │       │   │   │   │   │   ├── isMuiElement.js
     │   │       │   │   │   │   │   ├── memoTheme.d.ts
@@ -41944,6 +42608,8 @@
     │   │       │   │   │   │   ├── getScrollbarSize.js
     │   │       │   │   │   │   ├── index.d.ts
     │   │       │   │   │   │   ├── index.js
+    │   │       │   │   │   │   ├── isLayoutSupported.d.ts
+    │   │       │   │   │   │   ├── isLayoutSupported.js
     │   │       │   │   │   │   ├── isMuiElement.d.ts
     │   │       │   │   │   │   ├── isMuiElement.js
     │   │       │   │   │   │   ├── memoTheme.d.ts
@@ -44605,12 +45271,6 @@
     │   │   │   │   ├── shouldInstrument.js
     │   │   │   │   └── types.js
     │   │   │   ├── LICENSE
-    │   │   │   ├── node_modules
-    │   │   │   │   └── convert-source-map
-    │   │   │   │       ├── index.js
-    │   │   │   │       ├── LICENSE
-    │   │   │   │       ├── package.json
-    │   │   │   │       └── README.md
     │   │   │   └── package.json
     │   │   └── types
     │   │       ├── build
@@ -44982,18 +45642,6 @@
     │   │   │   │   │   └── tryRealpath.js
     │   │   │   │   ├── LICENSE
     │   │   │   │   └── package.json
-    │   │   │   ├── picomatch
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── constants.js
-    │   │   │   │   │   ├── parse.js
-    │   │   │   │   │   ├── picomatch.js
-    │   │   │   │   │   ├── scan.js
-    │   │   │   │   │   └── utils.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
     │   │   │   ├── @sinonjs
     │   │   │   │   ├── commons
     │   │   │   │   │   ├── lib
@@ -45175,6 +45823,11 @@
     │   │   │   │   ├── license
     │   │   │   │   ├── package.json
     │   │   │   │   └── readme.md
+    │   │   │   ├── convert-source-map
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── README.md
     │   │   │   ├── diff-sequences
     │   │   │   │   ├── build
     │   │   │   │   │   ├── index.d.ts
@@ -45590,18 +46243,6 @@
     │   │   │   │   │       ├── processChild.js
     │   │   │   │   │       ├── threadChild.d.ts
     │   │   │   │   │       └── threadChild.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── picomatch
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── constants.js
-    │   │   │   │   │   ├── parse.js
-    │   │   │   │   │   ├── picomatch.js
-    │   │   │   │   │   ├── scan.js
-    │   │   │   │   │   └── utils.js
     │   │   │   │   ├── LICENSE
     │   │   │   │   ├── package.json
     │   │   │   │   └── README.md
@@ -46119,19 +46760,6 @@
     │   │   │   ├── testPathPatternToRegExp.js
     │   │   │   └── tryRealpath.js
     │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   └── picomatch
-    │   │   │       ├── CHANGELOG.md
-    │   │   │       ├── index.js
-    │   │   │       ├── lib
-    │   │   │       │   ├── constants.js
-    │   │   │       │   ├── parse.js
-    │   │   │       │   ├── picomatch.js
-    │   │   │       │   ├── scan.js
-    │   │   │       │   └── utils.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── package.json
-    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── Readme.md
     │   ├── jest-validate
@@ -46212,293 +46840,6 @@
     │   │   │   └── types.js
     │   │   ├── LICENSE
     │   │   └── package.json
-    │   ├── jest-watch-typeahead
-    │   │   ├── build
-    │   │   │   ├── file_name_plugin
-    │   │   │   │   ├── plugin.js
-    │   │   │   │   └── prompt.js
-    │   │   │   ├── index.js
-    │   │   │   ├── lib
-    │   │   │   │   ├── pattern_mode_helpers.js
-    │   │   │   │   ├── scroll.js
-    │   │   │   │   └── utils.js
-    │   │   │   ├── test_name_plugin
-    │   │   │   │   ├── plugin.js
-    │   │   │   │   └── prompt.js
-    │   │   │   └── types
-    │   │   │       └── Config.js
-    │   │   ├── filename.js
-    │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   ├── ansi-styles
-    │   │   │   │   ├── index.d.ts
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── license
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── readme.md
-    │   │   │   ├── emittery
-    │   │   │   │   ├── index.d.ts
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── license
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── readme.md
-    │   │   │   ├── @jest
-    │   │   │   │   ├── console
-    │   │   │   │   │   ├── build
-    │   │   │   │   │   │   ├── BufferedConsole.js
-    │   │   │   │   │   │   ├── CustomConsole.js
-    │   │   │   │   │   │   ├── getConsoleOutput.js
-    │   │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   │   ├── index.js
-    │   │   │   │   │   │   ├── NullConsole.js
-    │   │   │   │   │   │   └── types.js
-    │   │   │   │   │   ├── LICENSE
-    │   │   │   │   │   ├── node_modules
-    │   │   │   │   │   │   └── slash
-    │   │   │   │   │   │       ├── index.d.ts
-    │   │   │   │   │   │       ├── index.js
-    │   │   │   │   │   │       ├── license
-    │   │   │   │   │   │       ├── package.json
-    │   │   │   │   │   │       └── readme.md
-    │   │   │   │   │   └── package.json
-    │   │   │   │   ├── schemas
-    │   │   │   │   │   ├── build
-    │   │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   │   └── index.js
-    │   │   │   │   │   ├── LICENSE
-    │   │   │   │   │   ├── package.json
-    │   │   │   │   │   └── README.md
-    │   │   │   │   ├── test-result
-    │   │   │   │   │   ├── build
-    │   │   │   │   │   │   ├── formatTestResults.js
-    │   │   │   │   │   │   ├── helpers.js
-    │   │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   │   ├── index.js
-    │   │   │   │   │   │   └── types.js
-    │   │   │   │   │   ├── LICENSE
-    │   │   │   │   │   └── package.json
-    │   │   │   │   └── types
-    │   │   │   │       ├── build
-    │   │   │   │       │   ├── Circus.js
-    │   │   │   │       │   ├── Config.js
-    │   │   │   │       │   ├── Global.js
-    │   │   │   │       │   ├── index.d.ts
-    │   │   │   │       │   ├── index.js
-    │   │   │   │       │   ├── TestResult.js
-    │   │   │   │       │   └── Transform.js
-    │   │   │   │       ├── LICENSE
-    │   │   │   │       ├── package.json
-    │   │   │   │       └── README.md
-    │   │   │   ├── jest-message-util
-    │   │   │   │   ├── build
-    │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   └── types.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── node_modules
-    │   │   │   │   │   └── slash
-    │   │   │   │   │       ├── index.d.ts
-    │   │   │   │   │       ├── index.js
-    │   │   │   │   │       ├── license
-    │   │   │   │   │       ├── package.json
-    │   │   │   │   │       └── readme.md
-    │   │   │   │   └── package.json
-    │   │   │   ├── jest-regex-util
-    │   │   │   │   ├── build
-    │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   └── index.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   └── package.json
-    │   │   │   ├── jest-util
-    │   │   │   │   ├── build
-    │   │   │   │   │   ├── clearLine.js
-    │   │   │   │   │   ├── convertDescriptorToString.js
-    │   │   │   │   │   ├── createDirectory.js
-    │   │   │   │   │   ├── createProcessObject.js
-    │   │   │   │   │   ├── deepCyclicCopy.js
-    │   │   │   │   │   ├── ErrorWithStack.js
-    │   │   │   │   │   ├── formatTime.js
-    │   │   │   │   │   ├── globsToMatcher.js
-    │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   ├── installCommonGlobals.js
-    │   │   │   │   │   ├── interopRequireDefault.js
-    │   │   │   │   │   ├── isInteractive.js
-    │   │   │   │   │   ├── isPromise.js
-    │   │   │   │   │   ├── pluralize.js
-    │   │   │   │   │   ├── preRunMessage.js
-    │   │   │   │   │   ├── replacePathSepForGlob.js
-    │   │   │   │   │   ├── requireOrImportModule.js
-    │   │   │   │   │   ├── setGlobal.js
-    │   │   │   │   │   ├── specialChars.js
-    │   │   │   │   │   ├── testPathPatternToRegExp.js
-    │   │   │   │   │   └── tryRealpath.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   └── package.json
-    │   │   │   ├── jest-watcher
-    │   │   │   │   ├── build
-    │   │   │   │   │   ├── BaseWatchPlugin.js
-    │   │   │   │   │   ├── constants.js
-    │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   ├── JestHooks.js
-    │   │   │   │   │   ├── lib
-    │   │   │   │   │   │   ├── colorize.js
-    │   │   │   │   │   │   ├── formatTestNameByPattern.js
-    │   │   │   │   │   │   ├── patternModeHelpers.js
-    │   │   │   │   │   │   ├── Prompt.js
-    │   │   │   │   │   │   └── scroll.js
-    │   │   │   │   │   ├── PatternPrompt.js
-    │   │   │   │   │   ├── TestWatcher.js
-    │   │   │   │   │   └── types.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── node_modules
-    │   │   │   │   │   ├── string-length
-    │   │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   │   ├── index.js
-    │   │   │   │   │   │   ├── license
-    │   │   │   │   │   │   ├── package.json
-    │   │   │   │   │   │   └── readme.md
-    │   │   │   │   │   └── strip-ansi
-    │   │   │   │   │       ├── index.d.ts
-    │   │   │   │   │       ├── index.js
-    │   │   │   │   │       ├── license
-    │   │   │   │   │       ├── package.json
-    │   │   │   │   │       └── readme.md
-    │   │   │   │   └── package.json
-    │   │   │   ├── picomatch
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── constants.js
-    │   │   │   │   │   ├── parse.js
-    │   │   │   │   │   ├── picomatch.js
-    │   │   │   │   │   ├── scan.js
-    │   │   │   │   │   └── utils.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── pretty-format
-    │   │   │   │   ├── build
-    │   │   │   │   │   ├── collections.js
-    │   │   │   │   │   ├── index.d.ts
-    │   │   │   │   │   ├── index.js
-    │   │   │   │   │   ├── plugins
-    │   │   │   │   │   │   ├── AsymmetricMatcher.js
-    │   │   │   │   │   │   ├── ConvertAnsi.js
-    │   │   │   │   │   │   ├── DOMCollection.js
-    │   │   │   │   │   │   ├── DOMElement.js
-    │   │   │   │   │   │   ├── Immutable.js
-    │   │   │   │   │   │   ├── lib
-    │   │   │   │   │   │   │   ├── escapeHTML.js
-    │   │   │   │   │   │   │   └── markup.js
-    │   │   │   │   │   │   ├── ReactElement.js
-    │   │   │   │   │   │   └── ReactTestComponent.js
-    │   │   │   │   │   └── types.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── react-is
-    │   │   │   │   ├── cjs
-    │   │   │   │   │   ├── react-is.development.js
-    │   │   │   │   │   └── react-is.production.min.js
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   ├── README.md
-    │   │   │   │   └── umd
-    │   │   │   │       ├── react-is.development.js
-    │   │   │   │       └── react-is.production.min.js
-    │   │   │   ├── @sinclair
-    │   │   │   │   └── typebox
-    │   │   │   │       ├── compiler
-    │   │   │   │       │   ├── compiler.d.ts
-    │   │   │   │       │   ├── compiler.js
-    │   │   │   │       │   ├── index.d.ts
-    │   │   │   │       │   └── index.js
-    │   │   │   │       ├── conditional
-    │   │   │   │       │   ├── conditional.d.ts
-    │   │   │   │       │   ├── conditional.js
-    │   │   │   │       │   ├── index.d.ts
-    │   │   │   │       │   ├── index.js
-    │   │   │   │       │   ├── structural.d.ts
-    │   │   │   │       │   └── structural.js
-    │   │   │   │       ├── errors
-    │   │   │   │       │   ├── errors.d.ts
-    │   │   │   │       │   ├── errors.js
-    │   │   │   │       │   ├── index.d.ts
-    │   │   │   │       │   └── index.js
-    │   │   │   │       ├── format
-    │   │   │   │       │   ├── format.d.ts
-    │   │   │   │       │   ├── format.js
-    │   │   │   │       │   ├── index.d.ts
-    │   │   │   │       │   └── index.js
-    │   │   │   │       ├── guard
-    │   │   │   │       │   ├── guard.d.ts
-    │   │   │   │       │   ├── guard.js
-    │   │   │   │       │   ├── index.d.ts
-    │   │   │   │       │   └── index.js
-    │   │   │   │       ├── license
-    │   │   │   │       ├── package.json
-    │   │   │   │       ├── readme.md
-    │   │   │   │       ├── typebox.d.ts
-    │   │   │   │       ├── typebox.js
-    │   │   │   │       └── value
-    │   │   │   │           ├── cast.d.ts
-    │   │   │   │           ├── cast.js
-    │   │   │   │           ├── check.d.ts
-    │   │   │   │           ├── check.js
-    │   │   │   │           ├── clone.d.ts
-    │   │   │   │           ├── clone.js
-    │   │   │   │           ├── create.d.ts
-    │   │   │   │           ├── create.js
-    │   │   │   │           ├── delta.d.ts
-    │   │   │   │           ├── delta.js
-    │   │   │   │           ├── equal.d.ts
-    │   │   │   │           ├── equal.js
-    │   │   │   │           ├── index.d.ts
-    │   │   │   │           ├── index.js
-    │   │   │   │           ├── is.d.ts
-    │   │   │   │           ├── is.js
-    │   │   │   │           ├── pointer.d.ts
-    │   │   │   │           ├── pointer.js
-    │   │   │   │           ├── value.d.ts
-    │   │   │   │           └── value.js
-    │   │   │   ├── slash
-    │   │   │   │   ├── index.d.ts
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── license
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── readme.md
-    │   │   │   ├── string-length
-    │   │   │   │   ├── index.d.ts
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── license
-    │   │   │   │   ├── node_modules
-    │   │   │   │   │   └── char-regex
-    │   │   │   │   │       ├── index.d.ts
-    │   │   │   │   │       ├── index.js
-    │   │   │   │   │       ├── license
-    │   │   │   │   │       ├── package.json
-    │   │   │   │   │       └── readme.md
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── readme.md
-    │   │   │   └── strip-ansi
-    │   │   │       ├── index.d.ts
-    │   │   │       ├── index.js
-    │   │   │       ├── license
-    │   │   │       ├── node_modules
-    │   │   │       │   └── ansi-regex
-    │   │   │       │       ├── index.d.ts
-    │   │   │       │       ├── index.js
-    │   │   │       │       ├── license
-    │   │   │       │       ├── package.json
-    │   │   │       │       └── readme.md
-    │   │   │       ├── package.json
-    │   │   │       └── readme.md
-    │   │   ├── package.json
-    │   │   ├── README.md
-    │   │   └── testname.js
     │   ├── jest-worker
     │   │   ├── build
     │   │   │   ├── base
@@ -46546,6 +46887,125 @@
     │   │   ├── package.json
     │   │   ├── README.md
     │   │   └── register.js
+    │   ├── jose
+    │   │   ├── dist
+    │   │   │   ├── types
+    │   │   │   │   ├── index.d.ts
+    │   │   │   │   ├── jwe
+    │   │   │   │   │   ├── compact
+    │   │   │   │   │   │   ├── decrypt.d.ts
+    │   │   │   │   │   │   └── encrypt.d.ts
+    │   │   │   │   │   ├── flattened
+    │   │   │   │   │   │   ├── decrypt.d.ts
+    │   │   │   │   │   │   └── encrypt.d.ts
+    │   │   │   │   │   └── general
+    │   │   │   │   │       ├── decrypt.d.ts
+    │   │   │   │   │       └── encrypt.d.ts
+    │   │   │   │   ├── jwk
+    │   │   │   │   │   ├── embedded.d.ts
+    │   │   │   │   │   └── thumbprint.d.ts
+    │   │   │   │   ├── jwks
+    │   │   │   │   │   ├── local.d.ts
+    │   │   │   │   │   └── remote.d.ts
+    │   │   │   │   ├── jws
+    │   │   │   │   │   ├── compact
+    │   │   │   │   │   │   ├── sign.d.ts
+    │   │   │   │   │   │   └── verify.d.ts
+    │   │   │   │   │   ├── flattened
+    │   │   │   │   │   │   ├── sign.d.ts
+    │   │   │   │   │   │   └── verify.d.ts
+    │   │   │   │   │   └── general
+    │   │   │   │   │       ├── sign.d.ts
+    │   │   │   │   │       └── verify.d.ts
+    │   │   │   │   ├── jwt
+    │   │   │   │   │   ├── decrypt.d.ts
+    │   │   │   │   │   ├── encrypt.d.ts
+    │   │   │   │   │   ├── sign.d.ts
+    │   │   │   │   │   ├── unsecured.d.ts
+    │   │   │   │   │   └── verify.d.ts
+    │   │   │   │   ├── key
+    │   │   │   │   │   ├── export.d.ts
+    │   │   │   │   │   ├── generate_key_pair.d.ts
+    │   │   │   │   │   ├── generate_secret.d.ts
+    │   │   │   │   │   └── import.d.ts
+    │   │   │   │   ├── types.d.ts
+    │   │   │   │   └── util
+    │   │   │   │       ├── base64url.d.ts
+    │   │   │   │       ├── decode_jwt.d.ts
+    │   │   │   │       ├── decode_protected_header.d.ts
+    │   │   │   │       └── errors.d.ts
+    │   │   │   └── webapi
+    │   │   │       ├── index.js
+    │   │   │       ├── jwe
+    │   │   │       │   ├── compact
+    │   │   │       │   │   ├── decrypt.js
+    │   │   │       │   │   └── encrypt.js
+    │   │   │       │   ├── flattened
+    │   │   │       │   │   ├── decrypt.js
+    │   │   │       │   │   └── encrypt.js
+    │   │   │       │   └── general
+    │   │   │       │       ├── decrypt.js
+    │   │   │       │       └── encrypt.js
+    │   │   │       ├── jwk
+    │   │   │       │   ├── embedded.js
+    │   │   │       │   └── thumbprint.js
+    │   │   │       ├── jwks
+    │   │   │       │   ├── local.js
+    │   │   │       │   └── remote.js
+    │   │   │       ├── jws
+    │   │   │       │   ├── compact
+    │   │   │       │   │   ├── sign.js
+    │   │   │       │   │   └── verify.js
+    │   │   │       │   ├── flattened
+    │   │   │       │   │   ├── sign.js
+    │   │   │       │   │   └── verify.js
+    │   │   │       │   └── general
+    │   │   │       │       ├── sign.js
+    │   │   │       │       └── verify.js
+    │   │   │       ├── jwt
+    │   │   │       │   ├── decrypt.js
+    │   │   │       │   ├── encrypt.js
+    │   │   │       │   ├── sign.js
+    │   │   │       │   ├── unsecured.js
+    │   │   │       │   └── verify.js
+    │   │   │       ├── key
+    │   │   │       │   ├── export.js
+    │   │   │       │   ├── generate_key_pair.js
+    │   │   │       │   ├── generate_secret.js
+    │   │   │       │   └── import.js
+    │   │   │       ├── lib
+    │   │   │       │   ├── aesgcmkw.js
+    │   │   │       │   ├── aeskw.js
+    │   │   │       │   ├── asn1.js
+    │   │   │       │   ├── base64.js
+    │   │   │       │   ├── buffer_utils.js
+    │   │   │       │   ├── check_key_type.js
+    │   │   │       │   ├── content_encryption.js
+    │   │   │       │   ├── crypto_key.js
+    │   │   │       │   ├── deflate.js
+    │   │   │       │   ├── ecdhes.js
+    │   │   │       │   ├── helpers.js
+    │   │   │       │   ├── invalid_key_input.js
+    │   │   │       │   ├── is_key_like.js
+    │   │   │       │   ├── jwk_to_key.js
+    │   │   │       │   ├── jwt_claims_set.js
+    │   │   │       │   ├── key_management.js
+    │   │   │       │   ├── key_to_jwk.js
+    │   │   │       │   ├── normalize_key.js
+    │   │   │       │   ├── pbes2kw.js
+    │   │   │       │   ├── rsaes.js
+    │   │   │       │   ├── signing.js
+    │   │   │       │   ├── type_checks.js
+    │   │   │       │   ├── validate_algorithms.js
+    │   │   │       │   └── validate_crit.js
+    │   │   │       └── util
+    │   │   │           ├── base64url.js
+    │   │   │           ├── decode_jwt.js
+    │   │   │           ├── decode_protected_header.js
+    │   │   │           └── errors.js
+    │   │   ├── LICENSE.md
+    │   │   ├── package.json
+    │   │   └── README.md
     │   ├── @jridgewell
     │   │   ├── gen-mapping
     │   │   │   ├── dist
@@ -47236,37 +47696,6 @@
     │   │   │       └── vm-shim.js
     │   │   ├── LICENSE.txt
     │   │   ├── node_modules
-    │   │   │   ├── escodegen
-    │   │   │   │   ├── bin
-    │   │   │   │   │   ├── escodegen.js
-    │   │   │   │   │   └── esgenerate.js
-    │   │   │   │   ├── escodegen.js
-    │   │   │   │   ├── LICENSE.BSD
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
-    │   │   │   ├── source-map
-    │   │   │   │   ├── CHANGELOG.md
-    │   │   │   │   ├── dist
-    │   │   │   │   │   ├── source-map.debug.js
-    │   │   │   │   │   ├── source-map.js
-    │   │   │   │   │   ├── source-map.min.js
-    │   │   │   │   │   └── source-map.min.js.map
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── array-set.js
-    │   │   │   │   │   ├── base64.js
-    │   │   │   │   │   ├── base64-vlq.js
-    │   │   │   │   │   ├── binary-search.js
-    │   │   │   │   │   ├── mapping-list.js
-    │   │   │   │   │   ├── quick-sort.js
-    │   │   │   │   │   ├── source-map-consumer.js
-    │   │   │   │   │   ├── source-map-generator.js
-    │   │   │   │   │   ├── source-node.js
-    │   │   │   │   │   └── util.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   ├── README.md
-    │   │   │   │   ├── source-map.d.ts
-    │   │   │   │   └── source-map.js
     │   │   │   └── ws
     │   │   │       ├── browser.js
     │   │   │       ├── index.js
@@ -47333,6 +47762,82 @@
     │   │   ├── package.json
     │   │   ├── README.md
     │   │   └── utils.js
+    │   ├── jsonld
+    │   │   ├── dist
+    │   │   │   ├── jsonld.esm.js
+    │   │   │   ├── jsonld.esm.min.js
+    │   │   │   ├── jsonld.esm.min.js.map
+    │   │   │   ├── jsonld.js
+    │   │   │   ├── jsonld.min.js
+    │   │   │   └── jsonld.min.js.map
+    │   │   ├── lib
+    │   │   │   ├── compact.js
+    │   │   │   ├── constants.js
+    │   │   │   ├── context.js
+    │   │   │   ├── ContextResolver.js
+    │   │   │   ├── documentLoaders
+    │   │   │   │   ├── node.js
+    │   │   │   │   └── xhr.js
+    │   │   │   ├── events.js
+    │   │   │   ├── expand.js
+    │   │   │   ├── flatten.js
+    │   │   │   ├── frame.js
+    │   │   │   ├── fromRdf.js
+    │   │   │   ├── graphTypes.js
+    │   │   │   ├── index.js
+    │   │   │   ├── JsonLdError.js
+    │   │   │   ├── jsonld.js
+    │   │   │   ├── JsonLdProcessor.js
+    │   │   │   ├── nodeMap.js
+    │   │   │   ├── NQuads.js
+    │   │   │   ├── platform-browser.js
+    │   │   │   ├── platform.js
+    │   │   │   ├── RequestQueue.js
+    │   │   │   ├── ResolvedContext.js
+    │   │   │   ├── toRdf.js
+    │   │   │   ├── types.js
+    │   │   │   ├── url.js
+    │   │   │   └── util.js
+    │   │   ├── LICENSE
+    │   │   ├── node_modules
+    │   │   │   ├── lru-cache
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── README.md
+    │   │   │   └── yallist
+    │   │   │       ├── iterator.js
+    │   │   │       ├── LICENSE
+    │   │   │       ├── package.json
+    │   │   │       ├── README.md
+    │   │   │       └── yallist.js
+    │   │   ├── package.json
+    │   │   └── README.md
+    │   ├── jsonld-signatures
+    │   │   ├── lib
+    │   │   │   ├── constants.js
+    │   │   │   ├── contexts.js
+    │   │   │   ├── documentLoader.js
+    │   │   │   ├── jsonld-signatures.js
+    │   │   │   ├── ProofChain.js
+    │   │   │   ├── ProofSet.js
+    │   │   │   ├── purposes
+    │   │   │   │   ├── AssertionProofPurpose.js
+    │   │   │   │   ├── AuthenticationProofPurpose.js
+    │   │   │   │   ├── ControllerProofPurpose.js
+    │   │   │   │   └── ProofPurpose.js
+    │   │   │   ├── purposes.js
+    │   │   │   ├── sha256digest-browser.js
+    │   │   │   ├── sha256digest.js
+    │   │   │   ├── suites
+    │   │   │   │   ├── LinkedDataProof.js
+    │   │   │   │   └── LinkedDataSignature.js
+    │   │   │   ├── suites.js
+    │   │   │   ├── util.js
+    │   │   │   └── VerificationError.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   └── README.md
     │   ├── json-parse-even-better-errors
     │   │   ├── CHANGELOG.md
     │   │   ├── index.js
@@ -47367,7 +47872,9 @@
     │   │   │       ├── bin
     │   │   │       │   ├── esparse.js
     │   │   │       │   └── esvalidate.js
+    │   │   │       ├── ChangeLog
     │   │   │       ├── esprima.js
+    │   │   │       ├── LICENSE.BSD
     │   │   │       ├── package.json
     │   │   │       ├── README.md
     │   │   │       └── test
@@ -47384,6 +47891,7 @@
     │   │       ├── lessons.js
     │   │       ├── parse.js
     │   │       ├── query.js
+    │   │       ├── security.js
     │   │       ├── slice.js
     │   │       ├── stringify.js
     │   │       └── sugar.js
@@ -47715,6 +48223,87 @@
     │   │   │   ├── index.js
     │   │   │   ├── index.min.js
     │   │   │   └── index.mjs
+    │   │   ├── package.json
+    │   │   └── readme.md
+    │   ├── ky
+    │   │   ├── distribution
+    │   │   │   ├── core
+    │   │   │   │   ├── constants.d.ts
+    │   │   │   │   ├── constants.js
+    │   │   │   │   ├── constants.js.map
+    │   │   │   │   ├── Ky.d.ts
+    │   │   │   │   ├── Ky.js
+    │   │   │   │   └── Ky.js.map
+    │   │   │   ├── errors
+    │   │   │   │   ├── ForceRetryError.d.ts
+    │   │   │   │   ├── ForceRetryError.js
+    │   │   │   │   ├── ForceRetryError.js.map
+    │   │   │   │   ├── HTTPError.d.ts
+    │   │   │   │   ├── HTTPError.js
+    │   │   │   │   ├── HTTPError.js.map
+    │   │   │   │   ├── NonError.d.ts
+    │   │   │   │   ├── NonError.js
+    │   │   │   │   ├── NonError.js.map
+    │   │   │   │   ├── TimeoutError.d.ts
+    │   │   │   │   ├── TimeoutError.js
+    │   │   │   │   └── TimeoutError.js.map
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.js.map
+    │   │   │   ├── types
+    │   │   │   │   ├── common.d.ts
+    │   │   │   │   ├── common.js
+    │   │   │   │   ├── common.js.map
+    │   │   │   │   ├── hooks.d.ts
+    │   │   │   │   ├── hooks.js
+    │   │   │   │   ├── hooks.js.map
+    │   │   │   │   ├── ky.d.ts
+    │   │   │   │   ├── ky.js
+    │   │   │   │   ├── ky.js.map
+    │   │   │   │   ├── options.d.ts
+    │   │   │   │   ├── options.js
+    │   │   │   │   ├── options.js.map
+    │   │   │   │   ├── request.d.ts
+    │   │   │   │   ├── request.js
+    │   │   │   │   ├── request.js.map
+    │   │   │   │   ├── response.d.ts
+    │   │   │   │   ├── response.js
+    │   │   │   │   ├── response.js.map
+    │   │   │   │   ├── ResponsePromise.d.ts
+    │   │   │   │   ├── ResponsePromise.js
+    │   │   │   │   ├── ResponsePromise.js.map
+    │   │   │   │   ├── retry.d.ts
+    │   │   │   │   ├── retry.js
+    │   │   │   │   └── retry.js.map
+    │   │   │   └── utils
+    │   │   │       ├── body.d.ts
+    │   │   │       ├── body.js
+    │   │   │       ├── body.js.map
+    │   │   │       ├── delay.d.ts
+    │   │   │       ├── delay.js
+    │   │   │       ├── delay.js.map
+    │   │   │       ├── is.d.ts
+    │   │   │       ├── is.js
+    │   │   │       ├── is.js.map
+    │   │   │       ├── merge.d.ts
+    │   │   │       ├── merge.js
+    │   │   │       ├── merge.js.map
+    │   │   │       ├── normalize.d.ts
+    │   │   │       ├── normalize.js
+    │   │   │       ├── normalize.js.map
+    │   │   │       ├── options.d.ts
+    │   │   │       ├── options.js
+    │   │   │       ├── options.js.map
+    │   │   │       ├── timeout.d.ts
+    │   │   │       ├── timeout.js
+    │   │   │       ├── timeout.js.map
+    │   │   │       ├── type-guards.d.ts
+    │   │   │       ├── type-guards.js
+    │   │   │       ├── type-guards.js.map
+    │   │   │       ├── types.d.ts
+    │   │   │       ├── types.js
+    │   │   │       └── types.js.map
+    │   │   ├── license
     │   │   ├── package.json
     │   │   └── readme.md
     │   ├── language-subtag-registry
@@ -48099,8 +48688,6 @@
     │   │   ├── findLast.js
     │   │   ├── findLastKey.js
     │   │   ├── first.js
-    │   │   ├── flake.lock
-    │   │   ├── flake.nix
     │   │   ├── flatMapDeep.js
     │   │   ├── flatMapDepth.js
     │   │   ├── flatMap.js
@@ -48750,7 +49337,6 @@
     │   │   ├── _reEvaluate.js
     │   │   ├── _reInterpolate.js
     │   │   ├── reject.js
-    │   │   ├── release.md
     │   │   ├── remove.js
     │   │   ├── _reorder.js
     │   │   ├── repeat.js
@@ -49215,19 +49801,6 @@
     │   ├── micromatch
     │   │   ├── index.js
     │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   └── picomatch
-    │   │   │       ├── CHANGELOG.md
-    │   │   │       ├── index.js
-    │   │   │       ├── lib
-    │   │   │       │   ├── constants.js
-    │   │   │       │   ├── parse.js
-    │   │   │       │   ├── picomatch.js
-    │   │   │       │   ├── scan.js
-    │   │   │       │   └── utils.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── package.json
-    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── mime
@@ -53678,25 +54251,18 @@
     │   │   │   ├── js-binding.js
     │   │   │   ├── LICENSE
     │   │   │   ├── load-image.js
+    │   │   │   ├── node-canvas.d.ts
+    │   │   │   ├── node-canvas.js
     │   │   │   ├── package.json
     │   │   │   └── README.md
-    │   │   ├── canvas-android-arm64
-    │   │   ├── canvas-darwin-arm64
-    │   │   ├── canvas-darwin-x64
-    │   │   ├── canvas-linux-arm64-gnu
-    │   │   ├── canvas-linux-arm64-musl
-    │   │   ├── canvas-linux-arm-gnueabihf
-    │   │   ├── canvas-linux-riscv64-gnu
     │   │   ├── canvas-linux-x64-gnu
     │   │   │   ├── package.json
     │   │   │   ├── README.md
     │   │   │   └── skia.linux-x64-gnu.node
-    │   │   ├── canvas-linux-x64-musl
-    │   │   │   ├── package.json
-    │   │   │   ├── README.md
-    │   │   │   └── skia.linux-x64-musl.node
-    │   │   ├── canvas-win32-arm64-msvc
-    │   │   └── canvas-win32-x64-msvc
+    │   │   └── canvas-linux-x64-musl
+    │   │       ├── package.json
+    │   │       ├── README.md
+    │   │       └── skia.linux-x64-musl.node
     │   ├── natural-compare
     │   │   ├── index.js
     │   │   ├── package.json
@@ -53862,6 +54428,17 @@
     │   │       │       ├── package.json
     │   │       │       └── README.md
     │   │       └── package.json
+    │   ├── @noble
+    │   │   └── ed25519
+    │   │       ├── lib
+    │   │       │   ├── esm
+    │   │       │   │   ├── index.js
+    │   │       │   │   └── package.json
+    │   │       │   ├── index.d.ts
+    │   │       │   └── index.js
+    │   │       ├── LICENSE
+    │   │       ├── package.json
+    │   │       └── README.md
     │   ├── no-case
     │   │   ├── dist
     │   │   │   ├── index.d.ts
@@ -53880,6 +54457,42 @@
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
+    │   ├── node-exports-info
+    │   │   ├── CHANGELOG.md
+    │   │   ├── eslint.config.mjs
+    │   │   ├── getCategoriesForRange.d.ts
+    │   │   ├── getCategoriesForRange.js
+    │   │   ├── getCategory.d.ts
+    │   │   ├── getCategoryFlags.d.ts
+    │   │   ├── getCategoryFlags.js
+    │   │   ├── getCategoryInfo.d.ts
+    │   │   ├── getCategoryInfo.js
+    │   │   ├── getCategory.js
+    │   │   ├── getConditionsForCategory.d.ts
+    │   │   ├── getConditionsForCategory.js
+    │   │   ├── getRange.d.ts
+    │   │   ├── getRange.js
+    │   │   ├── getRangePairs.d.ts
+    │   │   ├── getRangePairs.js
+    │   │   ├── isCategory.d.ts
+    │   │   ├── isCategory.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   ├── ranges.d.ts
+    │   │   ├── ranges.js
+    │   │   ├── README.md
+    │   │   ├── test
+    │   │   │   ├── getCategoriesForRange.js
+    │   │   │   ├── getCategoryFlags.js
+    │   │   │   ├── getCategoryInfo.js
+    │   │   │   ├── getCategory.js
+    │   │   │   ├── getConditionsForCategory.js
+    │   │   │   ├── getRange.js
+    │   │   │   ├── getRangePairs.js
+    │   │   │   ├── isCategory.js
+    │   │   │   └── versions.js
+    │   │   ├── tsconfig.json
+    │   │   └── types.d.ts
     │   ├── node-forge
     │   │   ├── dist
     │   │   │   ├── forge.all.min.js
@@ -54887,7 +55500,6 @@
     │   │   │   └── utils.js
     │   │   ├── LICENSE
     │   │   ├── package.json
-    │   │   ├── posix.js
     │   │   └── README.md
     │   ├── pify
     │   │   ├── index.js
@@ -55791,24 +56403,6 @@
     │   │   ├── LICENSE.md
     │   │   ├── package.json
     │   │   └── README.md
-    │   ├── postcss-load-config
-    │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   └── lilconfig
-    │   │   │       ├── LICENSE
-    │   │   │       ├── package.json
-    │   │   │       ├── readme.md
-    │   │   │       └── src
-    │   │   │           ├── index.d.ts
-    │   │   │           └── index.js
-    │   │   ├── package.json
-    │   │   ├── README.md
-    │   │   └── src
-    │   │       ├── index.d.ts
-    │   │       ├── index.js
-    │   │       ├── options.js
-    │   │       ├── plugins.js
-    │   │       └── req.js
     │   ├── postcss-loader
     │   │   ├── dist
     │   │   │   ├── cjs.js
@@ -56583,6 +57177,12 @@
     │   │   │   │   │   ├── css.json
     │   │   │   │   │   └── index.js
     │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── README.md
+    │   │   │   ├── sax
+    │   │   │   │   ├── lib
+    │   │   │   │   │   └── sax.js
+    │   │   │   │   ├── LICENSE.md
     │   │   │   │   ├── package.json
     │   │   │   │   └── README.md
     │   │   │   ├── source-map
@@ -57414,6 +58014,8 @@
     │   │       │   ├── isMobile.js
     │   │       │   ├── KeyCode.d.ts
     │   │       │   ├── KeyCode.js
+    │   │       │   ├── mergeProps.d.ts
+    │   │       │   ├── mergeProps.js
     │   │       │   ├── omit.d.ts
     │   │       │   ├── omit.js
     │   │       │   ├── pickAttrs.d.ts
@@ -57501,6 +58103,8 @@
     │   │       │   ├── isMobile.js
     │   │       │   ├── KeyCode.d.ts
     │   │       │   ├── KeyCode.js
+    │   │       │   ├── mergeProps.d.ts
+    │   │       │   ├── mergeProps.js
     │   │       │   ├── omit.d.ts
     │   │       │   ├── omit.js
     │   │       │   ├── pickAttrs.d.ts
@@ -57763,6 +58367,22 @@
     │   │   │       └── umd
     │   │   │           ├── react-is.development.js
     │   │   │           └── react-is.production.min.js
+    │   │   ├── package.json
+    │   │   └── README.md
+    │   ├── rdf-canonize
+    │   │   ├── index.js
+    │   │   ├── lib
+    │   │   │   ├── IdentifierIssuer.js
+    │   │   │   ├── index.js
+    │   │   │   ├── MessageDigest.js
+    │   │   │   ├── MessageDigest-webcrypto.js
+    │   │   │   ├── NQuads.js
+    │   │   │   ├── Permuter.js
+    │   │   │   ├── platform-browser.js
+    │   │   │   ├── platform.js
+    │   │   │   ├── RDFC10.js
+    │   │   │   └── RDFC10Sync.js
+    │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── react
@@ -58108,32 +58728,180 @@
     │   │   └── vitest.workspace.typescript.mts
     │   ├── react-icons
     │   │   ├── ai
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── bi
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── bs
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── cg
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── ci
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── di
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── fa
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── fa6
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── fc
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── fi
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── gi
-    │   │   │   └── index.js
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── go
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── gr
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── hi
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── hi2
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── im
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── index.d.ts
+    │   │   ├── index.js
+    │   │   ├── index.mjs
+    │   │   ├── io
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── io5
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── lia
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
     │   │   ├── lib
+    │   │   │   ├── iconBase.d.ts
     │   │   │   ├── iconBase.js
+    │   │   │   ├── iconBase.mjs
+    │   │   │   ├── iconContext.d.ts
     │   │   │   ├── iconContext.js
-    │   │   │   └── iconsManifest.js
-    │   │   └── LICENSE
+    │   │   │   ├── iconContext.mjs
+    │   │   │   ├── iconsManifest.d.ts
+    │   │   │   ├── iconsManifest.js
+    │   │   │   ├── iconsManifest.mjs
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── LICENSE
+    │   │   ├── lu
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── md
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── package.json
+    │   │   ├── pi
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── README.md
+    │   │   ├── ri
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── rx
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── si
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── sl
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── tb
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── tfi
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── ti
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   ├── vsc
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.mjs
+    │   │   │   └── package.json
+    │   │   └── wi
+    │   │       ├── index.d.ts
+    │   │       ├── index.js
+    │   │       ├── index.mjs
+    │   │       └── package.json
     │   ├── react-is
     │   │   ├── cjs
     │   │   │   ├── react-is.development.js
@@ -58279,6 +59047,12 @@
     │   │   │   └── react-app.d.ts
     │   │   ├── LICENSE
     │   │   ├── node_modules
+    │   │   │   ├── ansi-styles
+    │   │   │   │   ├── index.d.ts
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── license
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── readme.md
     │   │   │   ├── babel-jest
     │   │   │   │   ├── build
     │   │   │   │   │   ├── index.d.ts
@@ -58315,6 +59089,11 @@
     │   │   │   │   ├── CHANGELOG.md
     │   │   │   │   ├── index.mjs
     │   │   │   │   ├── LICENSE.txt
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── README.md
+    │   │   │   ├── convert-source-map
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── LICENSE
     │   │   │   │   ├── package.json
     │   │   │   │   └── README.md
     │   │   │   ├── dedent
@@ -58537,6 +59316,13 @@
     │   │   │   │   │   │   └── VerboseReporter.js
     │   │   │   │   │   ├── LICENSE
     │   │   │   │   │   └── package.json
+    │   │   │   │   ├── schemas
+    │   │   │   │   │   ├── build
+    │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   └── index.js
+    │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   ├── package.json
+    │   │   │   │   │   └── README.md
     │   │   │   │   ├── source-map
     │   │   │   │   │   ├── build
     │   │   │   │   │   │   ├── getCallsite.d.ts
@@ -59035,6 +59821,212 @@
     │   │   │   │   │   └── types.js
     │   │   │   │   ├── LICENSE
     │   │   │   │   └── package.json
+    │   │   │   ├── jest-watch-typeahead
+    │   │   │   │   ├── build
+    │   │   │   │   │   ├── file_name_plugin
+    │   │   │   │   │   │   ├── plugin.js
+    │   │   │   │   │   │   └── prompt.js
+    │   │   │   │   │   ├── index.js
+    │   │   │   │   │   ├── lib
+    │   │   │   │   │   │   ├── pattern_mode_helpers.js
+    │   │   │   │   │   │   ├── scroll.js
+    │   │   │   │   │   │   └── utils.js
+    │   │   │   │   │   ├── test_name_plugin
+    │   │   │   │   │   │   ├── plugin.js
+    │   │   │   │   │   │   └── prompt.js
+    │   │   │   │   │   └── types
+    │   │   │   │   │       └── Config.js
+    │   │   │   │   ├── filename.js
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── node_modules
+    │   │   │   │   │   ├── emittery
+    │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   ├── license
+    │   │   │   │   │   │   ├── package.json
+    │   │   │   │   │   │   └── readme.md
+    │   │   │   │   │   ├── @jest
+    │   │   │   │   │   │   ├── console
+    │   │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   │   ├── BufferedConsole.js
+    │   │   │   │   │   │   │   │   ├── CustomConsole.js
+    │   │   │   │   │   │   │   │   ├── getConsoleOutput.js
+    │   │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   │   ├── NullConsole.js
+    │   │   │   │   │   │   │   │   └── types.js
+    │   │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   │   ├── node_modules
+    │   │   │   │   │   │   │   │   └── slash
+    │   │   │   │   │   │   │   │       ├── index.d.ts
+    │   │   │   │   │   │   │   │       ├── index.js
+    │   │   │   │   │   │   │   │       ├── license
+    │   │   │   │   │   │   │   │       ├── package.json
+    │   │   │   │   │   │   │   │       └── readme.md
+    │   │   │   │   │   │   │   └── package.json
+    │   │   │   │   │   │   ├── test-result
+    │   │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   │   ├── formatTestResults.js
+    │   │   │   │   │   │   │   │   ├── helpers.js
+    │   │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   │   └── types.js
+    │   │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   │   └── package.json
+    │   │   │   │   │   │   └── types
+    │   │   │   │   │   │       ├── build
+    │   │   │   │   │   │       │   ├── Circus.js
+    │   │   │   │   │   │       │   ├── Config.js
+    │   │   │   │   │   │       │   ├── Global.js
+    │   │   │   │   │   │       │   ├── index.d.ts
+    │   │   │   │   │   │       │   ├── index.js
+    │   │   │   │   │   │       │   ├── TestResult.js
+    │   │   │   │   │   │       │   └── Transform.js
+    │   │   │   │   │   │       ├── LICENSE
+    │   │   │   │   │   │       ├── package.json
+    │   │   │   │   │   │       └── README.md
+    │   │   │   │   │   ├── jest-message-util
+    │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   └── types.js
+    │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   ├── node_modules
+    │   │   │   │   │   │   │   └── slash
+    │   │   │   │   │   │   │       ├── index.d.ts
+    │   │   │   │   │   │   │       ├── index.js
+    │   │   │   │   │   │   │       ├── license
+    │   │   │   │   │   │   │       ├── package.json
+    │   │   │   │   │   │   │       └── readme.md
+    │   │   │   │   │   │   └── package.json
+    │   │   │   │   │   ├── jest-regex-util
+    │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   └── index.js
+    │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   └── package.json
+    │   │   │   │   │   ├── jest-util
+    │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   ├── clearLine.js
+    │   │   │   │   │   │   │   ├── convertDescriptorToString.js
+    │   │   │   │   │   │   │   ├── createDirectory.js
+    │   │   │   │   │   │   │   ├── createProcessObject.js
+    │   │   │   │   │   │   │   ├── deepCyclicCopy.js
+    │   │   │   │   │   │   │   ├── ErrorWithStack.js
+    │   │   │   │   │   │   │   ├── formatTime.js
+    │   │   │   │   │   │   │   ├── globsToMatcher.js
+    │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   ├── installCommonGlobals.js
+    │   │   │   │   │   │   │   ├── interopRequireDefault.js
+    │   │   │   │   │   │   │   ├── isInteractive.js
+    │   │   │   │   │   │   │   ├── isPromise.js
+    │   │   │   │   │   │   │   ├── pluralize.js
+    │   │   │   │   │   │   │   ├── preRunMessage.js
+    │   │   │   │   │   │   │   ├── replacePathSepForGlob.js
+    │   │   │   │   │   │   │   ├── requireOrImportModule.js
+    │   │   │   │   │   │   │   ├── setGlobal.js
+    │   │   │   │   │   │   │   ├── specialChars.js
+    │   │   │   │   │   │   │   ├── testPathPatternToRegExp.js
+    │   │   │   │   │   │   │   └── tryRealpath.js
+    │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   └── package.json
+    │   │   │   │   │   ├── jest-watcher
+    │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   ├── BaseWatchPlugin.js
+    │   │   │   │   │   │   │   ├── constants.js
+    │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   ├── JestHooks.js
+    │   │   │   │   │   │   │   ├── lib
+    │   │   │   │   │   │   │   │   ├── colorize.js
+    │   │   │   │   │   │   │   │   ├── formatTestNameByPattern.js
+    │   │   │   │   │   │   │   │   ├── patternModeHelpers.js
+    │   │   │   │   │   │   │   │   ├── Prompt.js
+    │   │   │   │   │   │   │   │   └── scroll.js
+    │   │   │   │   │   │   │   ├── PatternPrompt.js
+    │   │   │   │   │   │   │   ├── TestWatcher.js
+    │   │   │   │   │   │   │   └── types.js
+    │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   ├── node_modules
+    │   │   │   │   │   │   │   ├── string-length
+    │   │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   │   ├── license
+    │   │   │   │   │   │   │   │   ├── package.json
+    │   │   │   │   │   │   │   │   └── readme.md
+    │   │   │   │   │   │   │   └── strip-ansi
+    │   │   │   │   │   │   │       ├── index.d.ts
+    │   │   │   │   │   │   │       ├── index.js
+    │   │   │   │   │   │   │       ├── license
+    │   │   │   │   │   │   │       ├── package.json
+    │   │   │   │   │   │   │       └── readme.md
+    │   │   │   │   │   │   └── package.json
+    │   │   │   │   │   ├── pretty-format
+    │   │   │   │   │   │   ├── build
+    │   │   │   │   │   │   │   ├── collections.js
+    │   │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   │   ├── plugins
+    │   │   │   │   │   │   │   │   ├── AsymmetricMatcher.js
+    │   │   │   │   │   │   │   │   ├── ConvertAnsi.js
+    │   │   │   │   │   │   │   │   ├── DOMCollection.js
+    │   │   │   │   │   │   │   │   ├── DOMElement.js
+    │   │   │   │   │   │   │   │   ├── Immutable.js
+    │   │   │   │   │   │   │   │   ├── lib
+    │   │   │   │   │   │   │   │   │   ├── escapeHTML.js
+    │   │   │   │   │   │   │   │   │   └── markup.js
+    │   │   │   │   │   │   │   │   ├── ReactElement.js
+    │   │   │   │   │   │   │   │   └── ReactTestComponent.js
+    │   │   │   │   │   │   │   └── types.js
+    │   │   │   │   │   │   ├── LICENSE
+    │   │   │   │   │   │   ├── package.json
+    │   │   │   │   │   │   └── README.md
+    │   │   │   │   │   ├── slash
+    │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   ├── license
+    │   │   │   │   │   │   ├── package.json
+    │   │   │   │   │   │   └── readme.md
+    │   │   │   │   │   ├── string-length
+    │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   ├── license
+    │   │   │   │   │   │   ├── node_modules
+    │   │   │   │   │   │   │   └── char-regex
+    │   │   │   │   │   │   │       ├── index.d.ts
+    │   │   │   │   │   │   │       ├── index.js
+    │   │   │   │   │   │   │       ├── license
+    │   │   │   │   │   │   │       ├── package.json
+    │   │   │   │   │   │   │       └── readme.md
+    │   │   │   │   │   │   ├── package.json
+    │   │   │   │   │   │   └── readme.md
+    │   │   │   │   │   ├── strip-ansi
+    │   │   │   │   │   │   ├── index.d.ts
+    │   │   │   │   │   │   ├── index.js
+    │   │   │   │   │   │   ├── license
+    │   │   │   │   │   │   ├── node_modules
+    │   │   │   │   │   │   │   └── ansi-regex
+    │   │   │   │   │   │   │       ├── index.d.ts
+    │   │   │   │   │   │   │       ├── index.js
+    │   │   │   │   │   │   │       ├── license
+    │   │   │   │   │   │   │       ├── package.json
+    │   │   │   │   │   │   │       └── readme.md
+    │   │   │   │   │   │   ├── package.json
+    │   │   │   │   │   │   └── readme.md
+    │   │   │   │   │   └── @types
+    │   │   │   │   │       └── yargs
+    │   │   │   │   │           ├── helpers.d.mts
+    │   │   │   │   │           ├── helpers.d.ts
+    │   │   │   │   │           ├── index.d.mts
+    │   │   │   │   │           ├── index.d.ts
+    │   │   │   │   │           ├── LICENSE
+    │   │   │   │   │           ├── package.json
+    │   │   │   │   │           ├── README.md
+    │   │   │   │   │           └── yargs.d.ts
+    │   │   │   │   ├── package.json
+    │   │   │   │   ├── README.md
+    │   │   │   │   └── testname.js
     │   │   │   ├── jest-worker
     │   │   │   │   ├── build
     │   │   │   │   │   ├── base
@@ -59066,18 +60058,17 @@
     │   │   │   │   ├── LICENSE
     │   │   │   │   ├── package.json
     │   │   │   │   └── README.md
-    │   │   │   ├── picomatch
-    │   │   │   │   ├── CHANGELOG.md
+    │   │   │   ├── react-is
+    │   │   │   │   ├── cjs
+    │   │   │   │   │   ├── react-is.development.js
+    │   │   │   │   │   └── react-is.production.min.js
     │   │   │   │   ├── index.js
-    │   │   │   │   ├── lib
-    │   │   │   │   │   ├── constants.js
-    │   │   │   │   │   ├── parse.js
-    │   │   │   │   │   ├── picomatch.js
-    │   │   │   │   │   ├── scan.js
-    │   │   │   │   │   └── utils.js
     │   │   │   │   ├── LICENSE
     │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
+    │   │   │   │   ├── README.md
+    │   │   │   │   └── umd
+    │   │   │   │       ├── react-is.development.js
+    │   │   │   │       └── react-is.production.min.js
     │   │   │   ├── resolve.exports
     │   │   │   │   ├── dist
     │   │   │   │   │   ├── index.js
@@ -59144,6 +60135,61 @@
     │   │   │   │   │   ├── to-comparators.js
     │   │   │   │   │   └── valid.js
     │   │   │   │   └── README.md
+    │   │   │   ├── @sinclair
+    │   │   │   │   └── typebox
+    │   │   │   │       ├── compiler
+    │   │   │   │       │   ├── compiler.d.ts
+    │   │   │   │       │   ├── compiler.js
+    │   │   │   │       │   ├── index.d.ts
+    │   │   │   │       │   └── index.js
+    │   │   │   │       ├── conditional
+    │   │   │   │       │   ├── conditional.d.ts
+    │   │   │   │       │   ├── conditional.js
+    │   │   │   │       │   ├── index.d.ts
+    │   │   │   │       │   ├── index.js
+    │   │   │   │       │   ├── structural.d.ts
+    │   │   │   │       │   └── structural.js
+    │   │   │   │       ├── errors
+    │   │   │   │       │   ├── errors.d.ts
+    │   │   │   │       │   ├── errors.js
+    │   │   │   │       │   ├── index.d.ts
+    │   │   │   │       │   └── index.js
+    │   │   │   │       ├── format
+    │   │   │   │       │   ├── format.d.ts
+    │   │   │   │       │   ├── format.js
+    │   │   │   │       │   ├── index.d.ts
+    │   │   │   │       │   └── index.js
+    │   │   │   │       ├── guard
+    │   │   │   │       │   ├── guard.d.ts
+    │   │   │   │       │   ├── guard.js
+    │   │   │   │       │   ├── index.d.ts
+    │   │   │   │       │   └── index.js
+    │   │   │   │       ├── license
+    │   │   │   │       ├── package.json
+    │   │   │   │       ├── readme.md
+    │   │   │   │       ├── typebox.d.ts
+    │   │   │   │       ├── typebox.js
+    │   │   │   │       └── value
+    │   │   │   │           ├── cast.d.ts
+    │   │   │   │           ├── cast.js
+    │   │   │   │           ├── check.d.ts
+    │   │   │   │           ├── check.js
+    │   │   │   │           ├── clone.d.ts
+    │   │   │   │           ├── clone.js
+    │   │   │   │           ├── create.d.ts
+    │   │   │   │           ├── create.js
+    │   │   │   │           ├── delta.d.ts
+    │   │   │   │           ├── delta.js
+    │   │   │   │           ├── equal.d.ts
+    │   │   │   │           ├── equal.js
+    │   │   │   │           ├── index.d.ts
+    │   │   │   │           ├── index.js
+    │   │   │   │           ├── is.d.ts
+    │   │   │   │           ├── is.js
+    │   │   │   │           ├── pointer.d.ts
+    │   │   │   │           ├── pointer.js
+    │   │   │   │           ├── value.d.ts
+    │   │   │   │           └── value.js
     │   │   │   ├── @sinonjs
     │   │   │   │   ├── commons
     │   │   │   │   │   ├── lib
@@ -59472,19 +60518,6 @@
     │   │   ├── index.d.ts
     │   │   ├── index.js
     │   │   ├── LICENSE
-    │   │   ├── node_modules
-    │   │   │   └── picomatch
-    │   │   │       ├── CHANGELOG.md
-    │   │   │       ├── index.js
-    │   │   │       ├── lib
-    │   │   │       │   ├── constants.js
-    │   │   │       │   ├── parse.js
-    │   │   │       │   ├── picomatch.js
-    │   │   │       │   ├── scan.js
-    │   │   │       │   └── utils.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── package.json
-    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── recursive-readdir
@@ -61003,6 +62036,11 @@
     │   │   │   └── value-processor.js
     │   │   ├── LICENSE
     │   │   ├── node_modules
+    │   │   │   ├── convert-source-map
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── README.md
     │   │   │   ├── picocolors
     │   │   │   │   ├── LICENSE
     │   │   │   │   ├── package.json
@@ -61145,18 +62183,6 @@
     │   │       │       └── package.json
     │   │       ├── LICENSE
     │   │       ├── node_modules
-    │   │       │   ├── picomatch
-    │   │       │   │   ├── CHANGELOG.md
-    │   │       │   │   ├── index.js
-    │   │       │   │   ├── lib
-    │   │       │   │   │   ├── constants.js
-    │   │       │   │   │   ├── parse.js
-    │   │       │   │   │   ├── picomatch.js
-    │   │       │   │   │   ├── scan.js
-    │   │       │   │   │   └── utils.js
-    │   │       │   │   ├── LICENSE
-    │   │       │   │   ├── package.json
-    │   │       │   │   └── README.md
     │   │       │   └── @types
     │   │       │       └── estree
     │   │       │           ├── index.d.ts
@@ -61251,96 +62277,143 @@
     │   │   └── eslint-patch
     │   │       ├── CHANGELOG.json
     │   │       ├── CHANGELOG.md
-    │   │       ├── custom-config-package-names.js
-    │   │       ├── eslint-bulk-suppressions.js
     │   │       ├── eslint.config.js
-    │   │       ├── lib
-    │   │       │   ├── custom-config-package-names.d.ts
-    │   │       │   ├── custom-config-package-names.d.ts.map
+    │   │       ├── lib-commonjs
     │   │       │   ├── custom-config-package-names.js
     │   │       │   ├── custom-config-package-names.js.map
     │   │       │   ├── eslint-bulk-suppressions
-    │   │       │   │   ├── ast-guards.d.ts
-    │   │       │   │   ├── ast-guards.d.ts.map
     │   │       │   │   ├── ast-guards.js
     │   │       │   │   ├── ast-guards.js.map
-    │   │       │   │   ├── bulk-suppressions-file.d.ts
-    │   │       │   │   ├── bulk-suppressions-file.d.ts.map
     │   │       │   │   ├── bulk-suppressions-file.js
     │   │       │   │   ├── bulk-suppressions-file.js.map
-    │   │       │   │   ├── bulk-suppressions-patch.d.ts
-    │   │       │   │   ├── bulk-suppressions-patch.d.ts.map
     │   │       │   │   ├── bulk-suppressions-patch.js
     │   │       │   │   ├── bulk-suppressions-patch.js.map
     │   │       │   │   ├── cli
-    │   │       │   │   │   ├── prune.d.ts
-    │   │       │   │   │   ├── prune.d.ts.map
     │   │       │   │   │   ├── prune.js
     │   │       │   │   │   ├── prune.js.map
-    │   │       │   │   │   ├── runEslint.d.ts
-    │   │       │   │   │   ├── runEslint.d.ts.map
     │   │       │   │   │   ├── runEslint.js
     │   │       │   │   │   ├── runEslint.js.map
-    │   │       │   │   │   ├── start.d.ts
-    │   │       │   │   │   ├── start.d.ts.map
     │   │       │   │   │   ├── start.js
     │   │       │   │   │   ├── start.js.map
-    │   │       │   │   │   ├── suppress.d.ts
-    │   │       │   │   │   ├── suppress.d.ts.map
     │   │       │   │   │   ├── suppress.js
     │   │       │   │   │   ├── suppress.js.map
     │   │       │   │   │   └── utils
-    │   │       │   │   │       ├── get-eslint-cli.d.ts
-    │   │       │   │   │       ├── get-eslint-cli.d.ts.map
     │   │       │   │   │       ├── get-eslint-cli.js
     │   │       │   │   │       ├── get-eslint-cli.js.map
-    │   │       │   │   │       ├── is-correct-cwd.d.ts
-    │   │       │   │   │       ├── is-correct-cwd.d.ts.map
     │   │       │   │   │       ├── is-correct-cwd.js
     │   │       │   │   │       ├── is-correct-cwd.js.map
-    │   │       │   │   │       ├── print-help.d.ts
-    │   │       │   │   │       ├── print-help.d.ts.map
     │   │       │   │   │       ├── print-help.js
     │   │       │   │   │       ├── print-help.js.map
-    │   │       │   │   │       ├── wrap-words-to-lines.d.ts
-    │   │       │   │   │       ├── wrap-words-to-lines.d.ts.map
     │   │       │   │   │       ├── wrap-words-to-lines.js
     │   │       │   │   │       └── wrap-words-to-lines.js.map
-    │   │       │   │   ├── constants.d.ts
-    │   │       │   │   ├── constants.d.ts.map
     │   │       │   │   ├── constants.js
     │   │       │   │   ├── constants.js.map
-    │   │       │   │   ├── generate-patched-file.d.ts
-    │   │       │   │   ├── generate-patched-file.d.ts.map
     │   │       │   │   ├── generate-patched-file.js
     │   │       │   │   ├── generate-patched-file.js.map
-    │   │       │   │   ├── index.d.ts
-    │   │       │   │   ├── index.d.ts.map
     │   │       │   │   ├── index.js
     │   │       │   │   ├── index.js.map
-    │   │       │   │   ├── path-utils.d.ts
-    │   │       │   │   ├── path-utils.d.ts.map
     │   │       │   │   ├── path-utils.js
     │   │       │   │   └── path-utils.js.map
     │   │       │   ├── exports
-    │   │       │   │   ├── eslint-bulk.d.ts
-    │   │       │   │   ├── eslint-bulk.d.ts.map
     │   │       │   │   ├── eslint-bulk.js
     │   │       │   │   └── eslint-bulk.js.map
-    │   │       │   ├── modern-module-resolution.d.ts
-    │   │       │   ├── modern-module-resolution.d.ts.map
     │   │       │   ├── modern-module-resolution.js
     │   │       │   ├── modern-module-resolution.js.map
-    │   │       │   ├── _patch-base.d.ts
-    │   │       │   ├── _patch-base.d.ts.map
     │   │       │   ├── _patch-base.js
     │   │       │   ├── _patch-base.js.map
+    │   │       │   ├── usage.js
+    │   │       │   └── usage.js.map
+    │   │       ├── lib-dts
+    │   │       │   ├── custom-config-package-names.d.ts
+    │   │       │   ├── custom-config-package-names.d.ts.map
+    │   │       │   ├── eslint-bulk-suppressions
+    │   │       │   │   ├── ast-guards.d.ts
+    │   │       │   │   ├── ast-guards.d.ts.map
+    │   │       │   │   ├── bulk-suppressions-file.d.ts
+    │   │       │   │   ├── bulk-suppressions-file.d.ts.map
+    │   │       │   │   ├── bulk-suppressions-patch.d.ts
+    │   │       │   │   ├── bulk-suppressions-patch.d.ts.map
+    │   │       │   │   ├── cli
+    │   │       │   │   │   ├── prune.d.ts
+    │   │       │   │   │   ├── prune.d.ts.map
+    │   │       │   │   │   ├── runEslint.d.ts
+    │   │       │   │   │   ├── runEslint.d.ts.map
+    │   │       │   │   │   ├── start.d.ts
+    │   │       │   │   │   ├── start.d.ts.map
+    │   │       │   │   │   ├── suppress.d.ts
+    │   │       │   │   │   ├── suppress.d.ts.map
+    │   │       │   │   │   └── utils
+    │   │       │   │   │       ├── get-eslint-cli.d.ts
+    │   │       │   │   │       ├── get-eslint-cli.d.ts.map
+    │   │       │   │   │       ├── is-correct-cwd.d.ts
+    │   │       │   │   │       ├── is-correct-cwd.d.ts.map
+    │   │       │   │   │       ├── print-help.d.ts
+    │   │       │   │   │       ├── print-help.d.ts.map
+    │   │       │   │   │       ├── wrap-words-to-lines.d.ts
+    │   │       │   │   │       └── wrap-words-to-lines.d.ts.map
+    │   │       │   │   ├── constants.d.ts
+    │   │       │   │   ├── constants.d.ts.map
+    │   │       │   │   ├── generate-patched-file.d.ts
+    │   │       │   │   ├── generate-patched-file.d.ts.map
+    │   │       │   │   ├── index.d.ts
+    │   │       │   │   ├── index.d.ts.map
+    │   │       │   │   ├── path-utils.d.ts
+    │   │       │   │   └── path-utils.d.ts.map
+    │   │       │   ├── exports
+    │   │       │   │   ├── eslint-bulk.d.ts
+    │   │       │   │   └── eslint-bulk.d.ts.map
+    │   │       │   ├── modern-module-resolution.d.ts
+    │   │       │   ├── modern-module-resolution.d.ts.map
+    │   │       │   ├── _patch-base.d.ts
+    │   │       │   ├── _patch-base.d.ts.map
     │   │       │   ├── usage.d.ts
-    │   │       │   ├── usage.d.ts.map
+    │   │       │   └── usage.d.ts.map
+    │   │       ├── lib-esm
+    │   │       │   ├── custom-config-package-names.js
+    │   │       │   ├── custom-config-package-names.js.map
+    │   │       │   ├── eslint-bulk-suppressions
+    │   │       │   │   ├── ast-guards.js
+    │   │       │   │   ├── ast-guards.js.map
+    │   │       │   │   ├── bulk-suppressions-file.js
+    │   │       │   │   ├── bulk-suppressions-file.js.map
+    │   │       │   │   ├── bulk-suppressions-patch.js
+    │   │       │   │   ├── bulk-suppressions-patch.js.map
+    │   │       │   │   ├── cli
+    │   │       │   │   │   ├── prune.js
+    │   │       │   │   │   ├── prune.js.map
+    │   │       │   │   │   ├── runEslint.js
+    │   │       │   │   │   ├── runEslint.js.map
+    │   │       │   │   │   ├── start.js
+    │   │       │   │   │   ├── start.js.map
+    │   │       │   │   │   ├── suppress.js
+    │   │       │   │   │   ├── suppress.js.map
+    │   │       │   │   │   └── utils
+    │   │       │   │   │       ├── get-eslint-cli.js
+    │   │       │   │   │       ├── get-eslint-cli.js.map
+    │   │       │   │   │       ├── is-correct-cwd.js
+    │   │       │   │   │       ├── is-correct-cwd.js.map
+    │   │       │   │   │       ├── print-help.js
+    │   │       │   │   │       ├── print-help.js.map
+    │   │       │   │   │       ├── wrap-words-to-lines.js
+    │   │       │   │   │       └── wrap-words-to-lines.js.map
+    │   │       │   │   ├── constants.js
+    │   │       │   │   ├── constants.js.map
+    │   │       │   │   ├── generate-patched-file.js
+    │   │       │   │   ├── generate-patched-file.js.map
+    │   │       │   │   ├── index.js
+    │   │       │   │   ├── index.js.map
+    │   │       │   │   ├── path-utils.js
+    │   │       │   │   └── path-utils.js.map
+    │   │       │   ├── exports
+    │   │       │   │   ├── eslint-bulk.js
+    │   │       │   │   └── eslint-bulk.js.map
+    │   │       │   ├── modern-module-resolution.js
+    │   │       │   ├── modern-module-resolution.js.map
+    │   │       │   ├── _patch-base.js
+    │   │       │   ├── _patch-base.js.map
     │   │       │   ├── usage.js
     │   │       │   └── usage.js.map
     │   │       ├── LICENSE
-    │   │       ├── modern-module-resolution.js
     │   │       ├── package.json
     │   │       └── README.md
     │   ├── safe-array-concat
@@ -61608,13 +62681,64 @@
     │   │   ├── package.json
     │   │   ├── README.md
     │   │   └── SECURITY.md
+    │   ├── serialize-error
+    │   │   ├── index.d.ts
+    │   │   ├── index.js
+    │   │   ├── license
+    │   │   ├── node_modules
+    │   │   │   └── type-fest
+    │   │   │       ├── base.d.ts
+    │   │   │       ├── index.d.ts
+    │   │   │       ├── license
+    │   │   │       ├── package.json
+    │   │   │       ├── readme.md
+    │   │   │       ├── source
+    │   │   │       │   ├── asyncify.d.ts
+    │   │   │       │   ├── async-return-type.d.ts
+    │   │   │       │   ├── basic.d.ts
+    │   │   │       │   ├── conditional-except.d.ts
+    │   │   │       │   ├── conditional-keys.d.ts
+    │   │   │       │   ├── conditional-pick.d.ts
+    │   │   │       │   ├── entries.d.ts
+    │   │   │       │   ├── entry.d.ts
+    │   │   │       │   ├── except.d.ts
+    │   │   │       │   ├── fixed-length-array.d.ts
+    │   │   │       │   ├── iterable-element.d.ts
+    │   │   │       │   ├── literal-union.d.ts
+    │   │   │       │   ├── merge.d.ts
+    │   │   │       │   ├── merge-exclusive.d.ts
+    │   │   │       │   ├── mutable.d.ts
+    │   │   │       │   ├── opaque.d.ts
+    │   │   │       │   ├── package-json.d.ts
+    │   │   │       │   ├── partial-deep.d.ts
+    │   │   │       │   ├── promisable.d.ts
+    │   │   │       │   ├── promise-value.d.ts
+    │   │   │       │   ├── readonly-deep.d.ts
+    │   │   │       │   ├── require-at-least-one.d.ts
+    │   │   │       │   ├── require-exactly-one.d.ts
+    │   │   │       │   ├── set-optional.d.ts
+    │   │   │       │   ├── set-required.d.ts
+    │   │   │       │   ├── set-return-type.d.ts
+    │   │   │       │   ├── stringified.d.ts
+    │   │   │       │   ├── tsconfig-json.d.ts
+    │   │   │       │   ├── union-to-intersection.d.ts
+    │   │   │       │   ├── utilities.d.ts
+    │   │   │       │   └── value-of.d.ts
+    │   │   │       └── ts41
+    │   │   │           ├── camel-case.d.ts
+    │   │   │           ├── delimiter-case.d.ts
+    │   │   │           ├── index.d.ts
+    │   │   │           ├── kebab-case.d.ts
+    │   │   │           ├── pascal-case.d.ts
+    │   │   │           └── snake-case.d.ts
+    │   │   ├── package.json
+    │   │   └── readme.md
     │   ├── serialize-javascript
     │   │   ├── index.js
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── serve-index
-    │   │   ├── HISTORY.md
     │   │   ├── index.js
     │   │   ├── LICENSE
     │   │   ├── node_modules
@@ -61652,23 +62776,11 @@
     │   │   │   │   ├── LICENSE
     │   │   │   │   ├── package.json
     │   │   │   │   └── README.md
-    │   │   │   ├── inherits
-    │   │   │   │   ├── inherits_browser.js
-    │   │   │   │   ├── inherits.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
     │   │   │   ├── ms
     │   │   │   │   ├── index.js
     │   │   │   │   ├── license.md
     │   │   │   │   ├── package.json
     │   │   │   │   └── readme.md
-    │   │   │   ├── setprototypeof
-    │   │   │   │   ├── index.d.ts
-    │   │   │   │   ├── index.js
-    │   │   │   │   ├── LICENSE
-    │   │   │   │   ├── package.json
-    │   │   │   │   └── README.md
     │   │   │   └── statuses
     │   │   │       ├── codes.json
     │   │   │       ├── HISTORY.md
@@ -62306,6 +63418,7 @@
     │   │       ├── package.json
     │   │       └── README.md
     │   ├── static-eval
+    │   │   ├── CHANGELOG.md
     │   │   ├── example
     │   │   │   ├── eval.js
     │   │   │   └── vars.js
@@ -62313,6 +63426,7 @@
     │   │   ├── LICENSE
     │   │   ├── package.json
     │   │   ├── readme.markdown
+    │   │   ├── security.md
     │   │   └── test
     │   │       ├── eval.js
     │   │       ├── prop.js
@@ -63421,13 +64535,280 @@
     │   │   │   ├── index.d.ts
     │   │   │   └── index.js
     │   │   ├── node_modules
-    │   │   │   └── lilconfig
+    │   │   │   ├── lilconfig
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   ├── readme.md
+    │   │   │   │   └── src
+    │   │   │   │       ├── index.d.ts
+    │   │   │   │       └── index.js
+    │   │   │   ├── postcss-load-config
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   ├── README.md
+    │   │   │   │   └── src
+    │   │   │   │       ├── index.d.ts
+    │   │   │   │       ├── index.js
+    │   │   │   │       ├── options.js
+    │   │   │   │       ├── plugins.js
+    │   │   │   │       └── req.js
+    │   │   │   └── yaml
+    │   │   │       ├── bin.mjs
+    │   │   │       ├── browser
+    │   │   │       │   ├── dist
+    │   │   │       │   │   ├── compose
+    │   │   │       │   │   │   ├── compose-collection.js
+    │   │   │       │   │   │   ├── compose-doc.js
+    │   │   │       │   │   │   ├── compose-node.js
+    │   │   │       │   │   │   ├── composer.js
+    │   │   │       │   │   │   ├── compose-scalar.js
+    │   │   │       │   │   │   ├── resolve-block-map.js
+    │   │   │       │   │   │   ├── resolve-block-scalar.js
+    │   │   │       │   │   │   ├── resolve-block-seq.js
+    │   │   │       │   │   │   ├── resolve-end.js
+    │   │   │       │   │   │   ├── resolve-flow-collection.js
+    │   │   │       │   │   │   ├── resolve-flow-scalar.js
+    │   │   │       │   │   │   ├── resolve-props.js
+    │   │   │       │   │   │   ├── util-contains-newline.js
+    │   │   │       │   │   │   ├── util-empty-scalar-position.js
+    │   │   │       │   │   │   ├── util-flow-indent-check.js
+    │   │   │       │   │   │   └── util-map-includes.js
+    │   │   │       │   │   ├── doc
+    │   │   │       │   │   │   ├── anchors.js
+    │   │   │       │   │   │   ├── applyReviver.js
+    │   │   │       │   │   │   ├── createNode.js
+    │   │   │       │   │   │   ├── directives.js
+    │   │   │       │   │   │   └── Document.js
+    │   │   │       │   │   ├── errors.js
+    │   │   │       │   │   ├── index.js
+    │   │   │       │   │   ├── log.js
+    │   │   │       │   │   ├── nodes
+    │   │   │       │   │   │   ├── addPairToJSMap.js
+    │   │   │       │   │   │   ├── Alias.js
+    │   │   │       │   │   │   ├── Collection.js
+    │   │   │       │   │   │   ├── identity.js
+    │   │   │       │   │   │   ├── Node.js
+    │   │   │       │   │   │   ├── Pair.js
+    │   │   │       │   │   │   ├── Scalar.js
+    │   │   │       │   │   │   ├── toJS.js
+    │   │   │       │   │   │   ├── YAMLMap.js
+    │   │   │       │   │   │   └── YAMLSeq.js
+    │   │   │       │   │   ├── parse
+    │   │   │       │   │   │   ├── cst.js
+    │   │   │       │   │   │   ├── cst-scalar.js
+    │   │   │       │   │   │   ├── cst-stringify.js
+    │   │   │       │   │   │   ├── cst-visit.js
+    │   │   │       │   │   │   ├── lexer.js
+    │   │   │       │   │   │   ├── line-counter.js
+    │   │   │       │   │   │   └── parser.js
+    │   │   │       │   │   ├── public-api.js
+    │   │   │       │   │   ├── schema
+    │   │   │       │   │   │   ├── common
+    │   │   │       │   │   │   │   ├── map.js
+    │   │   │       │   │   │   │   ├── null.js
+    │   │   │       │   │   │   │   ├── seq.js
+    │   │   │       │   │   │   │   └── string.js
+    │   │   │       │   │   │   ├── core
+    │   │   │       │   │   │   │   ├── bool.js
+    │   │   │       │   │   │   │   ├── float.js
+    │   │   │       │   │   │   │   ├── int.js
+    │   │   │       │   │   │   │   └── schema.js
+    │   │   │       │   │   │   ├── json
+    │   │   │       │   │   │   │   └── schema.js
+    │   │   │       │   │   │   ├── Schema.js
+    │   │   │       │   │   │   ├── tags.js
+    │   │   │       │   │   │   └── yaml-1.1
+    │   │   │       │   │   │       ├── binary.js
+    │   │   │       │   │   │       ├── bool.js
+    │   │   │       │   │   │       ├── float.js
+    │   │   │       │   │   │       ├── int.js
+    │   │   │       │   │   │       ├── merge.js
+    │   │   │       │   │   │       ├── omap.js
+    │   │   │       │   │   │       ├── pairs.js
+    │   │   │       │   │   │       ├── schema.js
+    │   │   │       │   │   │       ├── set.js
+    │   │   │       │   │   │       └── timestamp.js
+    │   │   │       │   │   ├── stringify
+    │   │   │       │   │   │   ├── foldFlowLines.js
+    │   │   │       │   │   │   ├── stringifyCollection.js
+    │   │   │       │   │   │   ├── stringifyComment.js
+    │   │   │       │   │   │   ├── stringifyDocument.js
+    │   │   │       │   │   │   ├── stringify.js
+    │   │   │       │   │   │   ├── stringifyNumber.js
+    │   │   │       │   │   │   ├── stringifyPair.js
+    │   │   │       │   │   │   └── stringifyString.js
+    │   │   │       │   │   ├── util.js
+    │   │   │       │   │   └── visit.js
+    │   │   │       │   ├── index.js
+    │   │   │       │   └── package.json
+    │   │   │       ├── dist
+    │   │   │       │   ├── cli.d.ts
+    │   │   │       │   ├── cli.mjs
+    │   │   │       │   ├── compose
+    │   │   │       │   │   ├── compose-collection.d.ts
+    │   │   │       │   │   ├── compose-collection.js
+    │   │   │       │   │   ├── compose-doc.d.ts
+    │   │   │       │   │   ├── compose-doc.js
+    │   │   │       │   │   ├── compose-node.d.ts
+    │   │   │       │   │   ├── compose-node.js
+    │   │   │       │   │   ├── composer.d.ts
+    │   │   │       │   │   ├── composer.js
+    │   │   │       │   │   ├── compose-scalar.d.ts
+    │   │   │       │   │   ├── compose-scalar.js
+    │   │   │       │   │   ├── resolve-block-map.d.ts
+    │   │   │       │   │   ├── resolve-block-map.js
+    │   │   │       │   │   ├── resolve-block-scalar.d.ts
+    │   │   │       │   │   ├── resolve-block-scalar.js
+    │   │   │       │   │   ├── resolve-block-seq.d.ts
+    │   │   │       │   │   ├── resolve-block-seq.js
+    │   │   │       │   │   ├── resolve-end.d.ts
+    │   │   │       │   │   ├── resolve-end.js
+    │   │   │       │   │   ├── resolve-flow-collection.d.ts
+    │   │   │       │   │   ├── resolve-flow-collection.js
+    │   │   │       │   │   ├── resolve-flow-scalar.d.ts
+    │   │   │       │   │   ├── resolve-flow-scalar.js
+    │   │   │       │   │   ├── resolve-props.d.ts
+    │   │   │       │   │   ├── resolve-props.js
+    │   │   │       │   │   ├── util-contains-newline.d.ts
+    │   │   │       │   │   ├── util-contains-newline.js
+    │   │   │       │   │   ├── util-empty-scalar-position.d.ts
+    │   │   │       │   │   ├── util-empty-scalar-position.js
+    │   │   │       │   │   ├── util-flow-indent-check.d.ts
+    │   │   │       │   │   ├── util-flow-indent-check.js
+    │   │   │       │   │   ├── util-map-includes.d.ts
+    │   │   │       │   │   └── util-map-includes.js
+    │   │   │       │   ├── doc
+    │   │   │       │   │   ├── anchors.d.ts
+    │   │   │       │   │   ├── anchors.js
+    │   │   │       │   │   ├── applyReviver.d.ts
+    │   │   │       │   │   ├── applyReviver.js
+    │   │   │       │   │   ├── createNode.d.ts
+    │   │   │       │   │   ├── createNode.js
+    │   │   │       │   │   ├── directives.d.ts
+    │   │   │       │   │   ├── directives.js
+    │   │   │       │   │   ├── Document.d.ts
+    │   │   │       │   │   └── Document.js
+    │   │   │       │   ├── errors.d.ts
+    │   │   │       │   ├── errors.js
+    │   │   │       │   ├── index.d.ts
+    │   │   │       │   ├── index.js
+    │   │   │       │   ├── log.d.ts
+    │   │   │       │   ├── log.js
+    │   │   │       │   ├── nodes
+    │   │   │       │   │   ├── addPairToJSMap.d.ts
+    │   │   │       │   │   ├── addPairToJSMap.js
+    │   │   │       │   │   ├── Alias.d.ts
+    │   │   │       │   │   ├── Alias.js
+    │   │   │       │   │   ├── Collection.d.ts
+    │   │   │       │   │   ├── Collection.js
+    │   │   │       │   │   ├── identity.d.ts
+    │   │   │       │   │   ├── identity.js
+    │   │   │       │   │   ├── Node.d.ts
+    │   │   │       │   │   ├── Node.js
+    │   │   │       │   │   ├── Pair.d.ts
+    │   │   │       │   │   ├── Pair.js
+    │   │   │       │   │   ├── Scalar.d.ts
+    │   │   │       │   │   ├── Scalar.js
+    │   │   │       │   │   ├── toJS.d.ts
+    │   │   │       │   │   ├── toJS.js
+    │   │   │       │   │   ├── YAMLMap.d.ts
+    │   │   │       │   │   ├── YAMLMap.js
+    │   │   │       │   │   ├── YAMLSeq.d.ts
+    │   │   │       │   │   └── YAMLSeq.js
+    │   │   │       │   ├── options.d.ts
+    │   │   │       │   ├── parse
+    │   │   │       │   │   ├── cst.d.ts
+    │   │   │       │   │   ├── cst.js
+    │   │   │       │   │   ├── cst-scalar.d.ts
+    │   │   │       │   │   ├── cst-scalar.js
+    │   │   │       │   │   ├── cst-stringify.d.ts
+    │   │   │       │   │   ├── cst-stringify.js
+    │   │   │       │   │   ├── cst-visit.d.ts
+    │   │   │       │   │   ├── cst-visit.js
+    │   │   │       │   │   ├── lexer.d.ts
+    │   │   │       │   │   ├── lexer.js
+    │   │   │       │   │   ├── line-counter.d.ts
+    │   │   │       │   │   ├── line-counter.js
+    │   │   │       │   │   ├── parser.d.ts
+    │   │   │       │   │   └── parser.js
+    │   │   │       │   ├── public-api.d.ts
+    │   │   │       │   ├── public-api.js
+    │   │   │       │   ├── schema
+    │   │   │       │   │   ├── common
+    │   │   │       │   │   │   ├── map.d.ts
+    │   │   │       │   │   │   ├── map.js
+    │   │   │       │   │   │   ├── null.d.ts
+    │   │   │       │   │   │   ├── null.js
+    │   │   │       │   │   │   ├── seq.d.ts
+    │   │   │       │   │   │   ├── seq.js
+    │   │   │       │   │   │   ├── string.d.ts
+    │   │   │       │   │   │   └── string.js
+    │   │   │       │   │   ├── core
+    │   │   │       │   │   │   ├── bool.d.ts
+    │   │   │       │   │   │   ├── bool.js
+    │   │   │       │   │   │   ├── float.d.ts
+    │   │   │       │   │   │   ├── float.js
+    │   │   │       │   │   │   ├── int.d.ts
+    │   │   │       │   │   │   ├── int.js
+    │   │   │       │   │   │   ├── schema.d.ts
+    │   │   │       │   │   │   └── schema.js
+    │   │   │       │   │   ├── json
+    │   │   │       │   │   │   ├── schema.d.ts
+    │   │   │       │   │   │   └── schema.js
+    │   │   │       │   │   ├── json-schema.d.ts
+    │   │   │       │   │   ├── Schema.d.ts
+    │   │   │       │   │   ├── Schema.js
+    │   │   │       │   │   ├── tags.d.ts
+    │   │   │       │   │   ├── tags.js
+    │   │   │       │   │   ├── types.d.ts
+    │   │   │       │   │   └── yaml-1.1
+    │   │   │       │   │       ├── binary.d.ts
+    │   │   │       │   │       ├── binary.js
+    │   │   │       │   │       ├── bool.d.ts
+    │   │   │       │   │       ├── bool.js
+    │   │   │       │   │       ├── float.d.ts
+    │   │   │       │   │       ├── float.js
+    │   │   │       │   │       ├── int.d.ts
+    │   │   │       │   │       ├── int.js
+    │   │   │       │   │       ├── merge.d.ts
+    │   │   │       │   │       ├── merge.js
+    │   │   │       │   │       ├── omap.d.ts
+    │   │   │       │   │       ├── omap.js
+    │   │   │       │   │       ├── pairs.d.ts
+    │   │   │       │   │       ├── pairs.js
+    │   │   │       │   │       ├── schema.d.ts
+    │   │   │       │   │       ├── schema.js
+    │   │   │       │   │       ├── set.d.ts
+    │   │   │       │   │       ├── set.js
+    │   │   │       │   │       ├── timestamp.d.ts
+    │   │   │       │   │       └── timestamp.js
+    │   │   │       │   ├── stringify
+    │   │   │       │   │   ├── foldFlowLines.d.ts
+    │   │   │       │   │   ├── foldFlowLines.js
+    │   │   │       │   │   ├── stringifyCollection.d.ts
+    │   │   │       │   │   ├── stringifyCollection.js
+    │   │   │       │   │   ├── stringifyComment.d.ts
+    │   │   │       │   │   ├── stringifyComment.js
+    │   │   │       │   │   ├── stringifyDocument.d.ts
+    │   │   │       │   │   ├── stringifyDocument.js
+    │   │   │       │   │   ├── stringify.d.ts
+    │   │   │       │   │   ├── stringify.js
+    │   │   │       │   │   ├── stringifyNumber.d.ts
+    │   │   │       │   │   ├── stringifyNumber.js
+    │   │   │       │   │   ├── stringifyPair.d.ts
+    │   │   │       │   │   ├── stringifyPair.js
+    │   │   │       │   │   ├── stringifyString.d.ts
+    │   │   │       │   │   └── stringifyString.js
+    │   │   │       │   ├── test-events.d.ts
+    │   │   │       │   ├── test-events.js
+    │   │   │       │   ├── util.d.ts
+    │   │   │       │   ├── util.js
+    │   │   │       │   ├── visit.d.ts
+    │   │   │       │   └── visit.js
     │   │   │       ├── LICENSE
     │   │   │       ├── package.json
-    │   │   │       ├── readme.md
-    │   │   │       └── src
-    │   │   │           ├── index.d.ts
-    │   │   │           └── index.js
+    │   │   │       ├── README.md
+    │   │   │       └── util.js
     │   │   ├── package.json
     │   │   ├── peers
     │   │   │   └── index.js
@@ -63743,6 +65124,7 @@
     │   │   │   ├── index.js
     │   │   │   ├── minify.js
     │   │   │   ├── options.json
+    │   │   │   ├── serialize-javascript.js
     │   │   │   └── utils.js
     │   │   ├── LICENSE
     │   │   ├── node_modules
@@ -63788,6 +65170,7 @@
     │   │   └── types
     │   │       ├── index.d.ts
     │   │       ├── minify.d.ts
+    │   │       ├── serialize-javascript.d.ts
     │   │       └── utils.d.ts
     │   ├── test-exclude
     │   │   ├── CHANGELOG.md
@@ -64211,6 +65594,28 @@
     │   │   │   ├── index.d.mts
     │   │   │   └── index.mjs
     │   │   ├── LICENSE
+    │   │   ├── node_modules
+    │   │   │   ├── fdir
+    │   │   │   │   ├── dist
+    │   │   │   │   │   ├── index.cjs
+    │   │   │   │   │   ├── index.d.cts
+    │   │   │   │   │   ├── index.d.mts
+    │   │   │   │   │   └── index.mjs
+    │   │   │   │   ├── LICENSE
+    │   │   │   │   ├── package.json
+    │   │   │   │   └── README.md
+    │   │   │   └── picomatch
+    │   │   │       ├── index.js
+    │   │   │       ├── lib
+    │   │   │       │   ├── constants.js
+    │   │   │       │   ├── parse.js
+    │   │   │       │   ├── picomatch.js
+    │   │   │       │   ├── scan.js
+    │   │   │       │   └── utils.js
+    │   │   │       ├── LICENSE
+    │   │   │       ├── package.json
+    │   │   │       ├── posix.js
+    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── tmpl
@@ -64281,13 +65686,6 @@
     │   │   └── test
     │   │       ├── index.html
     │   │       └── unit.js
-    │   ├── @trysound
-    │   │   └── sax
-    │   │       ├── lib
-    │   │       │   └── sax.js
-    │   │       ├── LICENSE
-    │   │       ├── package.json
-    │   │       └── README.md
     │   ├── tsconfig-paths
     │   │   ├── CHANGELOG.md
     │   │   ├── lib
@@ -67635,19 +69033,11 @@
     │   │   ├── amd
     │   │   │   ├── after.js
     │   │   │   ├── allKeys.js
-    │   │   │   ├── _apply.js
-    │   │   │   ├── _applyProperty.js
-    │   │   │   ├── _arrayAccessors.js
-    │   │   │   ├── _arrayMutators.js
     │   │   │   ├── _baseCreate.js
     │   │   │   ├── _baseIteratee.js
     │   │   │   ├── before.js
-    │   │   │   ├── _binarySearch.js
     │   │   │   ├── bindAll.js
-    │   │   │   ├── _bindCb4.js
-    │   │   │   ├── _bindCb.js
     │   │   │   ├── bind.js
-    │   │   │   ├── _byValue.js
     │   │   │   ├── _cb.js
     │   │   │   ├── chain.js
     │   │   │   ├── _chainResult.js
@@ -67656,7 +69046,6 @@
     │   │   │   ├── _collectNonEnumProps.js
     │   │   │   ├── compact.js
     │   │   │   ├── compose.js
-    │   │   │   ├── concat.js
     │   │   │   ├── constant.js
     │   │   │   ├── contains.js
     │   │   │   ├── countBy.js
@@ -67680,7 +69069,6 @@
     │   │   │   ├── _executeBound.js
     │   │   │   ├── extend.js
     │   │   │   ├── extendOwn.js
-    │   │   │   ├── _extremum.js
     │   │   │   ├── filter.js
     │   │   │   ├── findIndex.js
     │   │   │   ├── find.js
@@ -67690,12 +69078,10 @@
     │   │   │   ├── first.js
     │   │   │   ├── _flatten.js
     │   │   │   ├── flatten.js
-    │   │   │   ├── _forceNumericMinMax.js
     │   │   │   ├── functions.js
     │   │   │   ├── _getByteLength.js
     │   │   │   ├── get.js
     │   │   │   ├── _getLength.js
-    │   │   │   ├── _greater.js
     │   │   │   ├── groupBy.js
     │   │   │   ├── _group.js
     │   │   │   ├── _has.js
@@ -67739,17 +69125,12 @@
     │   │   │   ├── isWeakMap.js
     │   │   │   ├── isWeakSet.js
     │   │   │   ├── iteratee.js
-    │   │   │   ├── join.js
     │   │   │   ├── _keyInObj.js
     │   │   │   ├── keys.js
     │   │   │   ├── lastIndexOf.js
     │   │   │   ├── last.js
-    │   │   │   ├── _lessEqual.js
-    │   │   │   ├── _less.js
-    │   │   │   ├── _linearSearch.js
     │   │   │   ├── map.js
     │   │   │   ├── mapObject.js
-    │   │   │   ├── _mapReduce.js
     │   │   │   ├── matcher.js
     │   │   │   ├── max.js
     │   │   │   ├── memoize.js
@@ -67768,12 +69149,8 @@
     │   │   │   ├── partition.js
     │   │   │   ├── pick.js
     │   │   │   ├── pluck.js
-    │   │   │   ├── pop.js
     │   │   │   ├── property.js
     │   │   │   ├── propertyOf.js
-    │   │   │   ├── _pusher.js
-    │   │   │   ├── _push.js
-    │   │   │   ├── push.js
     │   │   │   ├── random.js
     │   │   │   ├── range.js
     │   │   │   ├── reduce.js
@@ -67782,23 +69159,16 @@
     │   │   │   ├── restArguments.js
     │   │   │   ├── rest.js
     │   │   │   ├── result.js
-    │   │   │   ├── reverse.js
     │   │   │   ├── sample.js
-    │   │   │   ├── _sequence.js
+    │   │   │   ├── _set.js
+    │   │   │   ├── set.js
     │   │   │   ├── _setup.js
     │   │   │   ├── _shallowProperty.js
-    │   │   │   ├── shift.js
     │   │   │   ├── shuffle.js
     │   │   │   ├── size.js
-    │   │   │   ├── _slice.js
-    │   │   │   ├── slice.js
     │   │   │   ├── some.js
     │   │   │   ├── sortBy.js
     │   │   │   ├── sortedIndex.js
-    │   │   │   ├── sortedLastIndex.js
-    │   │   │   ├── sort.js
-    │   │   │   ├── splice.js
-    │   │   │   ├── _strictEqual.js
     │   │   │   ├── _stringTagBug.js
     │   │   │   ├── _tagTester.js
     │   │   │   ├── tap.js
@@ -67810,7 +69180,6 @@
     │   │   │   ├── _toBufferView.js
     │   │   │   ├── _toPath.js
     │   │   │   ├── toPath.js
-    │   │   │   ├── toString.js
     │   │   │   ├── underscore-array-methods.js
     │   │   │   ├── underscore.js
     │   │   │   ├── unescape.js
@@ -67818,33 +69187,20 @@
     │   │   │   ├── union.js
     │   │   │   ├── uniq.js
     │   │   │   ├── uniqueId.js
-    │   │   │   ├── _unmethodize.js
-    │   │   │   ├── unshift.js
     │   │   │   ├── unzip.js
-    │   │   │   ├── value.js
     │   │   │   ├── values.js
     │   │   │   ├── where.js
     │   │   │   ├── without.js
-    │   │   │   ├── _wrapArrayAccessor.js
-    │   │   │   ├── _wrapArrayMutator.js
     │   │   │   ├── wrap.js
     │   │   │   └── zip.js
     │   │   ├── cjs
     │   │   │   ├── after.js
     │   │   │   ├── allKeys.js
-    │   │   │   ├── _apply.js
-    │   │   │   ├── _applyProperty.js
-    │   │   │   ├── _arrayAccessors.js
-    │   │   │   ├── _arrayMutators.js
     │   │   │   ├── _baseCreate.js
     │   │   │   ├── _baseIteratee.js
     │   │   │   ├── before.js
-    │   │   │   ├── _binarySearch.js
     │   │   │   ├── bindAll.js
-    │   │   │   ├── _bindCb4.js
-    │   │   │   ├── _bindCb.js
     │   │   │   ├── bind.js
-    │   │   │   ├── _byValue.js
     │   │   │   ├── _cb.js
     │   │   │   ├── chain.js
     │   │   │   ├── _chainResult.js
@@ -67853,7 +69209,6 @@
     │   │   │   ├── _collectNonEnumProps.js
     │   │   │   ├── compact.js
     │   │   │   ├── compose.js
-    │   │   │   ├── concat.js
     │   │   │   ├── constant.js
     │   │   │   ├── contains.js
     │   │   │   ├── countBy.js
@@ -67877,7 +69232,6 @@
     │   │   │   ├── _executeBound.js
     │   │   │   ├── extend.js
     │   │   │   ├── extendOwn.js
-    │   │   │   ├── _extremum.js
     │   │   │   ├── filter.js
     │   │   │   ├── findIndex.js
     │   │   │   ├── find.js
@@ -67887,12 +69241,10 @@
     │   │   │   ├── first.js
     │   │   │   ├── _flatten.js
     │   │   │   ├── flatten.js
-    │   │   │   ├── _forceNumericMinMax.js
     │   │   │   ├── functions.js
     │   │   │   ├── _getByteLength.js
     │   │   │   ├── get.js
     │   │   │   ├── _getLength.js
-    │   │   │   ├── _greater.js
     │   │   │   ├── groupBy.js
     │   │   │   ├── _group.js
     │   │   │   ├── _has.js
@@ -67936,17 +69288,12 @@
     │   │   │   ├── isWeakMap.js
     │   │   │   ├── isWeakSet.js
     │   │   │   ├── iteratee.js
-    │   │   │   ├── join.js
     │   │   │   ├── _keyInObj.js
     │   │   │   ├── keys.js
     │   │   │   ├── lastIndexOf.js
     │   │   │   ├── last.js
-    │   │   │   ├── _lessEqual.js
-    │   │   │   ├── _less.js
-    │   │   │   ├── _linearSearch.js
     │   │   │   ├── map.js
     │   │   │   ├── mapObject.js
-    │   │   │   ├── _mapReduce.js
     │   │   │   ├── matcher.js
     │   │   │   ├── max.js
     │   │   │   ├── memoize.js
@@ -67965,12 +69312,8 @@
     │   │   │   ├── partition.js
     │   │   │   ├── pick.js
     │   │   │   ├── pluck.js
-    │   │   │   ├── pop.js
     │   │   │   ├── property.js
     │   │   │   ├── propertyOf.js
-    │   │   │   ├── _pusher.js
-    │   │   │   ├── _push.js
-    │   │   │   ├── push.js
     │   │   │   ├── random.js
     │   │   │   ├── range.js
     │   │   │   ├── reduce.js
@@ -67979,23 +69322,16 @@
     │   │   │   ├── restArguments.js
     │   │   │   ├── rest.js
     │   │   │   ├── result.js
-    │   │   │   ├── reverse.js
     │   │   │   ├── sample.js
-    │   │   │   ├── _sequence.js
+    │   │   │   ├── _set.js
+    │   │   │   ├── set.js
     │   │   │   ├── _setup.js
     │   │   │   ├── _shallowProperty.js
-    │   │   │   ├── shift.js
     │   │   │   ├── shuffle.js
     │   │   │   ├── size.js
-    │   │   │   ├── _slice.js
-    │   │   │   ├── slice.js
     │   │   │   ├── some.js
     │   │   │   ├── sortBy.js
     │   │   │   ├── sortedIndex.js
-    │   │   │   ├── sortedLastIndex.js
-    │   │   │   ├── sort.js
-    │   │   │   ├── splice.js
-    │   │   │   ├── _strictEqual.js
     │   │   │   ├── _stringTagBug.js
     │   │   │   ├── _tagTester.js
     │   │   │   ├── tap.js
@@ -68007,7 +69343,6 @@
     │   │   │   ├── _toBufferView.js
     │   │   │   ├── _toPath.js
     │   │   │   ├── toPath.js
-    │   │   │   ├── toString.js
     │   │   │   ├── underscore-array-methods.js
     │   │   │   ├── underscore.js
     │   │   │   ├── unescape.js
@@ -68015,15 +69350,10 @@
     │   │   │   ├── union.js
     │   │   │   ├── uniq.js
     │   │   │   ├── uniqueId.js
-    │   │   │   ├── _unmethodize.js
-    │   │   │   ├── unshift.js
     │   │   │   ├── unzip.js
-    │   │   │   ├── value.js
     │   │   │   ├── values.js
     │   │   │   ├── where.js
     │   │   │   ├── without.js
-    │   │   │   ├── _wrapArrayAccessor.js
-    │   │   │   ├── _wrapArrayMutator.js
     │   │   │   ├── wrap.js
     │   │   │   └── zip.js
     │   │   ├── LICENSE
@@ -68142,6 +69472,7 @@
     │   │   │   ├── omit.js
     │   │   │   ├── once.js
     │   │   │   ├── _optimizeCb.js
+    │   │   │   ├── package.json
     │   │   │   ├── pairs.js
     │   │   │   ├── partial.js
     │   │   │   ├── partition.js
@@ -68196,9 +69527,216 @@
     │   │   ├── underscore-esm-min.js
     │   │   ├── underscore-esm-min.js.map
     │   │   ├── underscore.js
-    │   │   ├── underscore.js.map
     │   │   ├── underscore-min.js
-    │   │   └── underscore-min.js.map
+    │   │   ├── underscore-min.js.map
+    │   │   ├── underscore-node.cjs
+    │   │   ├── underscore-node.cjs.map
+    │   │   ├── underscore-node-f.cjs
+    │   │   ├── underscore-node-f.cjs.map
+    │   │   ├── underscore-node.mjs
+    │   │   ├── underscore-node.mjs.map
+    │   │   ├── underscore-umd.js
+    │   │   ├── underscore-umd.js.map
+    │   │   ├── underscore-umd-min.js
+    │   │   └── underscore-umd-min.js.map
+    │   ├── undici
+    │   │   ├── docs
+    │   │   │   └── docs
+    │   │   │       ├── api
+    │   │   │       │   ├── Agent.md
+    │   │   │       │   ├── api-lifecycle.md
+    │   │   │       │   ├── BalancedPool.md
+    │   │   │       │   ├── CacheStorage.md
+    │   │   │       │   ├── Client.md
+    │   │   │       │   ├── Connector.md
+    │   │   │       │   ├── ContentType.md
+    │   │   │       │   ├── Cookies.md
+    │   │   │       │   ├── Debug.md
+    │   │   │       │   ├── DiagnosticsChannel.md
+    │   │   │       │   ├── Dispatcher.md
+    │   │   │       │   ├── DispatchInterceptor.md
+    │   │   │       │   ├── EnvHttpProxyAgent.md
+    │   │   │       │   ├── Errors.md
+    │   │   │       │   ├── EventSource.md
+    │   │   │       │   ├── Fetch.md
+    │   │   │       │   ├── MockAgent.md
+    │   │   │       │   ├── MockClient.md
+    │   │   │       │   ├── MockErrors.md
+    │   │   │       │   ├── MockPool.md
+    │   │   │       │   ├── Pool.md
+    │   │   │       │   ├── PoolStats.md
+    │   │   │       │   ├── ProxyAgent.md
+    │   │   │       │   ├── RedirectHandler.md
+    │   │   │       │   ├── RetryAgent.md
+    │   │   │       │   ├── RetryHandler.md
+    │   │   │       │   ├── Util.md
+    │   │   │       │   └── WebSocket.md
+    │   │   │       └── best-practices
+    │   │   │           ├── client-certificate.md
+    │   │   │           ├── mocking-request.md
+    │   │   │           ├── proxy.md
+    │   │   │           └── writing-tests.md
+    │   │   ├── index.d.ts
+    │   │   ├── index-fetch.js
+    │   │   ├── index.js
+    │   │   ├── lib
+    │   │   │   ├── api
+    │   │   │   │   ├── abort-signal.js
+    │   │   │   │   ├── api-connect.js
+    │   │   │   │   ├── api-pipeline.js
+    │   │   │   │   ├── api-request.js
+    │   │   │   │   ├── api-stream.js
+    │   │   │   │   ├── api-upgrade.js
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── readable.js
+    │   │   │   │   └── util.js
+    │   │   │   ├── core
+    │   │   │   │   ├── connect.js
+    │   │   │   │   ├── constants.js
+    │   │   │   │   ├── diagnostics.js
+    │   │   │   │   ├── errors.js
+    │   │   │   │   ├── request.js
+    │   │   │   │   ├── symbols.js
+    │   │   │   │   ├── tree.js
+    │   │   │   │   └── util.js
+    │   │   │   ├── dispatcher
+    │   │   │   │   ├── agent.js
+    │   │   │   │   ├── balanced-pool.js
+    │   │   │   │   ├── client-h1.js
+    │   │   │   │   ├── client-h2.js
+    │   │   │   │   ├── client.js
+    │   │   │   │   ├── dispatcher-base.js
+    │   │   │   │   ├── dispatcher.js
+    │   │   │   │   ├── env-http-proxy-agent.js
+    │   │   │   │   ├── fixed-queue.js
+    │   │   │   │   ├── pool-base.js
+    │   │   │   │   ├── pool.js
+    │   │   │   │   ├── pool-stats.js
+    │   │   │   │   ├── proxy-agent.js
+    │   │   │   │   └── retry-agent.js
+    │   │   │   ├── global.js
+    │   │   │   ├── handler
+    │   │   │   │   ├── decorator-handler.js
+    │   │   │   │   ├── redirect-handler.js
+    │   │   │   │   └── retry-handler.js
+    │   │   │   ├── interceptor
+    │   │   │   │   ├── dns.js
+    │   │   │   │   ├── dump.js
+    │   │   │   │   ├── redirect-interceptor.js
+    │   │   │   │   ├── redirect.js
+    │   │   │   │   ├── response-error.js
+    │   │   │   │   └── retry.js
+    │   │   │   ├── llhttp
+    │   │   │   │   ├── constants.js
+    │   │   │   │   ├── llhttp_simd-wasm.js
+    │   │   │   │   ├── llhttp-wasm.js
+    │   │   │   │   └── utils.js
+    │   │   │   ├── mock
+    │   │   │   │   ├── mock-agent.js
+    │   │   │   │   ├── mock-client.js
+    │   │   │   │   ├── mock-errors.js
+    │   │   │   │   ├── mock-interceptor.js
+    │   │   │   │   ├── mock-pool.js
+    │   │   │   │   ├── mock-symbols.js
+    │   │   │   │   ├── mock-utils.js
+    │   │   │   │   ├── pending-interceptors-formatter.js
+    │   │   │   │   └── pluralizer.js
+    │   │   │   ├── util
+    │   │   │   │   └── timers.js
+    │   │   │   └── web
+    │   │   │       ├── cache
+    │   │   │       │   ├── cache.js
+    │   │   │       │   ├── cachestorage.js
+    │   │   │       │   ├── symbols.js
+    │   │   │       │   └── util.js
+    │   │   │       ├── cookies
+    │   │   │       │   ├── constants.js
+    │   │   │       │   ├── index.js
+    │   │   │       │   ├── parse.js
+    │   │   │       │   └── util.js
+    │   │   │       ├── eventsource
+    │   │   │       │   ├── eventsource.js
+    │   │   │       │   ├── eventsource-stream.js
+    │   │   │       │   └── util.js
+    │   │   │       ├── fetch
+    │   │   │       │   ├── body.js
+    │   │   │       │   ├── constants.js
+    │   │   │       │   ├── data-url.js
+    │   │   │       │   ├── dispatcher-weakref.js
+    │   │   │       │   ├── file.js
+    │   │   │       │   ├── formdata.js
+    │   │   │       │   ├── formdata-parser.js
+    │   │   │       │   ├── global.js
+    │   │   │       │   ├── headers.js
+    │   │   │       │   ├── index.js
+    │   │   │       │   ├── LICENSE
+    │   │   │       │   ├── request.js
+    │   │   │       │   ├── response.js
+    │   │   │       │   ├── symbols.js
+    │   │   │       │   ├── util.js
+    │   │   │       │   └── webidl.js
+    │   │   │       ├── fileapi
+    │   │   │       │   ├── encoding.js
+    │   │   │       │   ├── filereader.js
+    │   │   │       │   ├── progressevent.js
+    │   │   │       │   ├── symbols.js
+    │   │   │       │   └── util.js
+    │   │   │       └── websocket
+    │   │   │           ├── connection.js
+    │   │   │           ├── constants.js
+    │   │   │           ├── events.js
+    │   │   │           ├── frame.js
+    │   │   │           ├── permessage-deflate.js
+    │   │   │           ├── receiver.js
+    │   │   │           ├── sender.js
+    │   │   │           ├── symbols.js
+    │   │   │           ├── util.js
+    │   │   │           └── websocket.js
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   ├── README.md
+    │   │   ├── scripts
+    │   │   │   └── strip-comments.js
+    │   │   └── types
+    │   │       ├── agent.d.ts
+    │   │       ├── api.d.ts
+    │   │       ├── balanced-pool.d.ts
+    │   │       ├── cache.d.ts
+    │   │       ├── client.d.ts
+    │   │       ├── connector.d.ts
+    │   │       ├── content-type.d.ts
+    │   │       ├── cookies.d.ts
+    │   │       ├── diagnostics-channel.d.ts
+    │   │       ├── dispatcher.d.ts
+    │   │       ├── env-http-proxy-agent.d.ts
+    │   │       ├── errors.d.ts
+    │   │       ├── eventsource.d.ts
+    │   │       ├── fetch.d.ts
+    │   │       ├── file.d.ts
+    │   │       ├── filereader.d.ts
+    │   │       ├── formdata.d.ts
+    │   │       ├── global-dispatcher.d.ts
+    │   │       ├── global-origin.d.ts
+    │   │       ├── handlers.d.ts
+    │   │       ├── header.d.ts
+    │   │       ├── index.d.ts
+    │   │       ├── interceptors.d.ts
+    │   │       ├── mock-agent.d.ts
+    │   │       ├── mock-client.d.ts
+    │   │       ├── mock-errors.d.ts
+    │   │       ├── mock-interceptor.d.ts
+    │   │       ├── mock-pool.d.ts
+    │   │       ├── patch.d.ts
+    │   │       ├── pool.d.ts
+    │   │       ├── pool-stats.d.ts
+    │   │       ├── proxy-agent.d.ts
+    │   │       ├── readable.d.ts
+    │   │       ├── README.md
+    │   │       ├── retry-agent.d.ts
+    │   │       ├── retry-handler.d.ts
+    │   │       ├── util.d.ts
+    │   │       ├── webidl.d.ts
+    │   │       └── websocket.d.ts
     │   ├── undici-types
     │   │   ├── agent.d.ts
     │   │   ├── api.d.ts
@@ -68240,6 +69778,7 @@
     │   │   ├── README.md
     │   │   ├── retry-agent.d.ts
     │   │   ├── retry-handler.d.ts
+    │   │   ├── round-robin-pool.d.ts
     │   │   ├── snapshot-agent.d.ts
     │   │   ├── util.d.ts
     │   │   ├── utility.d.ts
@@ -68529,12 +70068,6 @@
     │   │   │   ├── source.js
     │   │   │   └── v8-to-istanbul.js
     │   │   ├── LICENSE.txt
-    │   │   ├── node_modules
-    │   │   │   └── convert-source-map
-    │   │   │       ├── index.js
-    │   │   │       ├── LICENSE
-    │   │   │       ├── package.json
-    │   │   │       └── README.md
     │   │   ├── package.json
     │   │   └── README.md
     │   ├── vary
@@ -68938,6 +70471,7 @@
     │   │   │   │   ├── ContextDependencyTemplateAsId.js
     │   │   │   │   ├── ContextDependencyTemplateAsRequireCall.js
     │   │   │   │   ├── ContextElementDependency.js
+    │   │   │   │   ├── CreateRequireParserPlugin.js
     │   │   │   │   ├── CreateScriptUrlDependency.js
     │   │   │   │   ├── CriticalDependencyWarning.js
     │   │   │   │   ├── CssIcssExportDependency.js
@@ -68998,6 +70532,7 @@
     │   │   │   │   ├── ModuleDependencyTemplateAsRequireId.js
     │   │   │   │   ├── ModuleHotAcceptDependency.js
     │   │   │   │   ├── ModuleHotDeclineDependency.js
+    │   │   │   │   ├── ModuleInitFragmentDependency.js
     │   │   │   │   ├── NullDependency.js
     │   │   │   │   ├── PrefetchDependency.js
     │   │   │   │   ├── processExportInfo.js
@@ -69326,6 +70861,7 @@
     │   │   │   │   └── URLParserPlugin.js
     │   │   │   ├── UseStrictPlugin.js
     │   │   │   ├── util
+    │   │   │   │   ├── AppendOnlyStackedSet.js
     │   │   │   │   ├── ArrayHelpers.js
     │   │   │   │   ├── ArrayQueue.js
     │   │   │   │   ├── AsyncQueue.js
@@ -71159,6 +72695,79 @@
     │   │           ├── ed3.d.ts
     │   │           ├── ed3.js
     │   │           └── ed3.js.map
+    │   ├── xml-crypto
+    │   │   ├── lib
+    │   │   │   ├── c14n-canonicalization.d.ts
+    │   │   │   ├── c14n-canonicalization.js
+    │   │   │   ├── c14n-canonicalization.js.map
+    │   │   │   ├── enveloped-signature.d.ts
+    │   │   │   ├── enveloped-signature.js
+    │   │   │   ├── enveloped-signature.js.map
+    │   │   │   ├── exclusive-canonicalization.d.ts
+    │   │   │   ├── exclusive-canonicalization.js
+    │   │   │   ├── exclusive-canonicalization.js.map
+    │   │   │   ├── hash-algorithms.d.ts
+    │   │   │   ├── hash-algorithms.js
+    │   │   │   ├── hash-algorithms.js.map
+    │   │   │   ├── index.d.ts
+    │   │   │   ├── index.js
+    │   │   │   ├── index.js.map
+    │   │   │   ├── signature-algorithms.d.ts
+    │   │   │   ├── signature-algorithms.js
+    │   │   │   ├── signature-algorithms.js.map
+    │   │   │   ├── signed-xml.d.ts
+    │   │   │   ├── signed-xml.js
+    │   │   │   ├── signed-xml.js.map
+    │   │   │   ├── types.d.ts
+    │   │   │   ├── types.js
+    │   │   │   ├── types.js.map
+    │   │   │   ├── utils.d.ts
+    │   │   │   ├── utils.js
+    │   │   │   └── utils.js.map
+    │   │   ├── LICENSE
+    │   │   ├── node_modules
+    │   │   │   └── @xmldom
+    │   │   │       └── xmldom
+    │   │   │           ├── CHANGELOG.md
+    │   │   │           ├── index.d.ts
+    │   │   │           ├── lib
+    │   │   │           │   ├── conventions.js
+    │   │   │           │   ├── dom.js
+    │   │   │           │   ├── dom-parser.js
+    │   │   │           │   ├── entities.js
+    │   │   │           │   ├── index.js
+    │   │   │           │   └── sax.js
+    │   │   │           ├── LICENSE
+    │   │   │           ├── package.json
+    │   │   │           ├── readme.md
+    │   │   │           └── SECURITY.md
+    │   │   ├── package.json
+    │   │   └── README.md
+    │   ├── @xmldom
+    │   │   ├── is-dom-node
+    │   │   │   ├── dist
+    │   │   │   │   ├── index.d.ts
+    │   │   │   │   ├── index.js
+    │   │   │   │   └── index.js.map
+    │   │   │   ├── LICENSE.md
+    │   │   │   ├── package.json
+    │   │   │   └── README.md
+    │   │   └── xmldom
+    │   │       ├── CHANGELOG.md
+    │   │       ├── index.d.ts
+    │   │       ├── lib
+    │   │       │   ├── conventions.js
+    │   │       │   ├── dom.js
+    │   │       │   ├── dom-parser.js
+    │   │       │   ├── entities.js
+    │   │       │   ├── errors.js
+    │   │       │   ├── grammar.js
+    │   │       │   ├── index.js
+    │   │       │   └── sax.js
+    │   │       ├── LICENSE
+    │   │       ├── package.json
+    │   │       ├── readme.md
+    │   │       └── SECURITY.md
     │   ├── xml-name-validator
     │   │   ├── lib
     │   │   │   ├── generated-parser.js
@@ -71167,6 +72776,21 @@
     │   │   ├── LICENSE.txt
     │   │   ├── package.json
     │   │   └── README.md
+    │   ├── xpath
+    │   │   ├── docs
+    │   │   │   ├── function resolvers.md
+    │   │   │   ├── namespace resolvers.md
+    │   │   │   ├── parsed expressions.md
+    │   │   │   ├── variable resolvers.md
+    │   │   │   ├── XPathEvaluator.md
+    │   │   │   ├── xpath methods.md
+    │   │   │   └── XPathResult.md
+    │   │   ├── LICENSE
+    │   │   ├── package.json
+    │   │   ├── README.md
+    │   │   ├── test.js
+    │   │   ├── xpath.d.ts
+    │   │   └── xpath.js
     │   ├── @xtuc
     │   │   ├── ieee754
     │   │   │   ├── dist
@@ -71205,6 +72829,70 @@
     │   │   ├── package.json
     │   │   ├── README.md
     │   │   └── yallist.js
+    │   ├── yaml
+    │   │   ├── browser
+    │   │   │   ├── dist
+    │   │   │   │   ├── index.js
+    │   │   │   │   ├── legacy-exports.js
+    │   │   │   │   ├── package.json
+    │   │   │   │   ├── parse-cst.js
+    │   │   │   │   ├── PlainValue-183afbad.js
+    │   │   │   │   ├── resolveSeq-67caf78a.js
+    │   │   │   │   ├── Schema-9530c078.js
+    │   │   │   │   ├── types.js
+    │   │   │   │   ├── util.js
+    │   │   │   │   └── warnings-5e4358fe.js
+    │   │   │   ├── index.js
+    │   │   │   ├── map.js
+    │   │   │   ├── pair.js
+    │   │   │   ├── parse-cst.js
+    │   │   │   ├── scalar.js
+    │   │   │   ├── schema.js
+    │   │   │   ├── seq.js
+    │   │   │   ├── types
+    │   │   │   │   ├── binary.js
+    │   │   │   │   ├── omap.js
+    │   │   │   │   ├── pairs.js
+    │   │   │   │   ├── set.js
+    │   │   │   │   └── timestamp.js
+    │   │   │   ├── types.js
+    │   │   │   └── util.js
+    │   │   ├── dist
+    │   │   │   ├── Document-a8d0fbf9.js
+    │   │   │   ├── index.js
+    │   │   │   ├── legacy-exports.js
+    │   │   │   ├── parse-cst.js
+    │   │   │   ├── PlainValue-516d5bc2.js
+    │   │   │   ├── resolveSeq-95613e94.js
+    │   │   │   ├── Schema-bcc6c2d7.js
+    │   │   │   ├── test-events.js
+    │   │   │   ├── types.js
+    │   │   │   ├── util.js
+    │   │   │   └── warnings-793925ce.js
+    │   │   ├── index.d.ts
+    │   │   ├── index.js
+    │   │   ├── LICENSE
+    │   │   ├── map.js
+    │   │   ├── package.json
+    │   │   ├── pair.js
+    │   │   ├── parse-cst.d.ts
+    │   │   ├── parse-cst.js
+    │   │   ├── README.md
+    │   │   ├── scalar.js
+    │   │   ├── schema.js
+    │   │   ├── seq.js
+    │   │   ├── types
+    │   │   │   ├── binary.js
+    │   │   │   ├── omap.js
+    │   │   │   ├── pairs.js
+    │   │   │   ├── set.js
+    │   │   │   └── timestamp.js
+    │   │   ├── types.d.ts
+    │   │   ├── types.js
+    │   │   ├── types.mjs
+    │   │   ├── util.d.ts
+    │   │   ├── util.js
+    │   │   └── util.mjs
     │   ├── yargs
     │   │   ├── browser.d.ts
     │   │   ├── browser.mjs
@@ -71392,10 +73080,12 @@
     │       │       └── source
     │       │           ├── all-extend.d.ts
     │       │           ├── all-union-fields.d.ts
+    │       │           ├── and-all.d.ts
     │       │           ├── and.d.ts
     │       │           ├── arrayable.d.ts
     │       │           ├── array-element.d.ts
     │       │           ├── array-indices.d.ts
+    │       │           ├── array-length.d.ts
     │       │           ├── array-reverse.d.ts
     │       │           ├── array-slice.d.ts
     │       │           ├── array-splice.d.ts
@@ -71424,6 +73114,7 @@
     │       │           ├── entry.d.ts
     │       │           ├── exact.d.ts
     │       │           ├── except.d.ts
+    │       │           ├── exclude-exactly.d.ts
     │       │           ├── exclude-rest-element.d.ts
     │       │           ├── exclude-strict.d.ts
     │       │           ├── exclusify-union.d.ts
@@ -71512,7 +73203,9 @@
     │       │           ├── omit-deep.d.ts
     │       │           ├── omit-index-signature.d.ts
     │       │           ├── opaque.d.ts
+    │       │           ├── optional.d.ts
     │       │           ├── optional-keys-of.d.ts
+    │       │           ├── or-all.d.ts
     │       │           ├── or.d.ts
     │       │           ├── override-properties.d.ts
     │       │           ├── package-json.d.ts
@@ -71556,6 +73249,7 @@
     │       │           ├── snake-cased-properties-deep.d.ts
     │       │           ├── snake-cased-properties.d.ts
     │       │           ├── snake-case.d.ts
+    │       │           ├── some-extend.d.ts
     │       │           ├── split.d.ts
     │       │           ├── split-on-rest-element.d.ts
     │       │           ├── spread.d.ts
@@ -71574,6 +73268,7 @@
     │       │           ├── tuple-to-union.d.ts
     │       │           ├── typed-array.d.ts
     │       │           ├── undefined-on-partial-deep.d.ts
+    │       │           ├── union-member.d.ts
     │       │           ├── union-to-intersection.d.ts
     │       │           ├── union-to-tuple.d.ts
     │       │           ├── unknown-array.d.ts
@@ -71609,6 +73304,8 @@
     │   ├── robots.txt
     │   └── theme.config.js
     ├── README.md
+    ├── scripts
+    │   └── aadhaar-to-vc.js
     ├── src
     │   ├── App.css
     │   ├── App.tsx
@@ -71799,6 +73496,7 @@
     │   │   └── ta.json
     │   ├── pages
     │   │   ├── Home.tsx
+    │   │   ├── LoanApplication.tsx
     │   │   ├── Offline.tsx
     │   │   ├── PageNotFound404.tsx
     │   │   ├── Scan.tsx
@@ -71874,4 +73572,4 @@
     ├── tailwind.config.js
     └── tsconfig.json
 
-7196 directories, 64679 files
+7452 directories, 66121 files
